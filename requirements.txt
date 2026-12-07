@@ -1,0 +1,10 @@
+# Direct dependencies for the CPU VMs. Exact versions of everything installed: requirements.lock.txt
+requests        # Hub API (T-09)
+pandas          # tables
+pyarrow         # parquet files, streaming
+openpyxl        # reading the catalog spreadsheets (T-12)
+huggingface_hub # repo metadata, file lists, gated access (T-10, T-11)
+datasets        # streaming text samples (T-22, T-32)
+numpy
+scipy           # confidence intervals, rank correlation (T-56, T-58)
+tqdm

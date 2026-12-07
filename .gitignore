@@ -1,0 +1,8 @@
+env/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+# raw harvest files are kept compressed in data/harvest/raw/
+data/harvest/raw_*.jsonl
