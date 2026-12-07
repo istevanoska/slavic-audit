@@ -33,6 +33,7 @@ tables:
       in_catalog:      {type: boolean, required: true, note: "listed in one of the five catalog sheets"}
       catalog_sheet:   {type: enum, values: [bg, hr, mk, sl, sr], note: "empty if not in the catalog"}
       host:            {type: enum, values: [huggingface, clarin.si, github, jrc, zenodo, other, none], required: true}
+      host_domain:     {type: string, note: "the site's domain, e.g. takelab.fer.hr (T-15)"}
       repo_id:         {type: string, pattern: '^[^/\s]+/[^/\s]+$', note: "Hub entries only"}
       url:             {type: string, pattern: '^https?://', note: "empty only when the catalog gives no link"}
       revision:        {type: string, pattern: '^[0-9a-f]{40}$', note: "Hub commit hash (T-10)"}
