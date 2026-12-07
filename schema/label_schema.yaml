@@ -1,4 +1,4 @@
-# T-04: label format. DRAFT v0.1, 7 December 2026, for review by the team.
+# T-04: label format. v1.0, 7 December 2026. Decisions agreed with the team lead on 7 December 2026.
 #
 # Two tables use this schema:
 #   catalog  one row per dataset x language: the cleaned catalog and the full list (T-12 to T-17)
@@ -10,7 +10,7 @@
 # `required: true` means the cell may not be empty.
 # Validate a table with: python code/validate.py <table.csv> <catalog|labels>
 
-version: 0.1
+version: 1.0
 
 shared_values:
   language: &language [bg, hr, mk, sl, sr, bs, cnr, sh]   # sh = Serbo-Croatian tag (sh or hbs on the Hub)
@@ -24,18 +24,20 @@ shared_values:
 tables:
 
   catalog:
-    key: [entry_id, language]
+    key: [catalog_sheet, catalog_row]
+    key_note: "Catalog rows are dataset x subset x language; rows added from the harvest (T-17) leave catalog_row empty and use [entry_id, language]."
     columns:
-      entry_id:        {type: string, required: true, note: "repo_id for Hub entries, the URL for others"}
+      catalog_row:     {type: integer, note: "row number in the original sheet, for tracing every value back"}
+      entry_id:        {type: string, required: true, note: "repo_id for Hub entries, the URL (or the name if there is no URL) for others"}
       language:        {type: enum, values: *language, required: true}
       in_catalog:      {type: boolean, required: true, note: "listed in one of the five catalog sheets"}
       catalog_sheet:   {type: enum, values: [bg, hr, mk, sl, sr], note: "empty if not in the catalog"}
-      host:            {type: enum, values: [huggingface, clarin.si, github, jrc, zenodo, other], required: true}
+      host:            {type: enum, values: [huggingface, clarin.si, github, jrc, zenodo, other, none], required: true}
       repo_id:         {type: string, pattern: '^[^/\s]+/[^/\s]+$', note: "Hub entries only"}
-      url:             {type: string, pattern: '^https?://', required: true}
+      url:             {type: string, pattern: '^https?://', note: "empty only when the catalog gives no link"}
       revision:        {type: string, pattern: '^[0-9a-f]{40}$', note: "Hub commit hash (T-10)"}
       revision_missing_reason: {type: string, note: "required when a Hub entry has no revision"}
-      link_status:     {type: enum, values: [ok, gated, auth_required, renamed, dead], required: true}
+      link_status:     {type: enum, values: [unchecked, ok, gated, auth_required, renamed, dead], required: true, note: "unchecked until T-14 and T-15"}
       renamed_to:      {type: string, note: "new repo_id or URL when link_status = renamed"}
       gated:           {type: enum, values: ["false", auto, manual]}
       created_at:      {type: datetime, note: "Hub upload date, not the date the data was made"}
@@ -45,11 +47,13 @@ tables:
       subsets:         {type: string, note: "subset (config) names joined with ;"}
       columns:         {type: string, note: "name:type pairs joined with ;, e.g. text:string;label:int64"}
       modality:        {type: list, values: [text, audio, image, video, tabular, document, multimodal, other]}
+      # Rule (agreed 7 Dec 2026): dataset_type says what the data looks like; task says what it is used for.
+      # A NER dataset is dataset_type labeled_dataset, task token-classification.
       dataset_type:
         type: enum
         required: true
         values:
-          - monolingual_corpus   # running text, e.g. web, news, Wikipedia
+          - text_corpus          # running text, not aligned: web, news, Wikipedia, books (one or more languages)
           - parallel_corpus      # aligned text in two or more languages
           - labeled_dataset      # text with task labels, meant for training
           - benchmark            # meant for evaluation, e.g. a test suite or exam set
@@ -58,18 +62,32 @@ tables:
           - dialogue             # multi-turn conversations
           - lexical_resource     # lexicon, dictionary, word list, embeddings
           - speech               # audio with or without transcripts
+          - multimodal           # images or video with text
           - other
-          - unknown
-      task:            {type: enum_file, file: vocab/hub_task_categories.txt, required: true}
-      task_secondary:  {type: list, file: vocab/hub_task_categories.txt}
+          - unknown              # also used for the catalog's "miscellaneous" and empty cells (agreed 7 Dec 2026)
+      dataset_type_catalog: {type: string, note: "the catalog's original value, unchanged"}
+      task:            {type: enum_file, file: vocab/hub_task_categories.txt, required: true, note: "first task listed"}
+      task_secondary:  {type: list, file: vocab/hub_task_categories.txt, note: "the other tasks listed"}
+      task_catalog:    {type: string, note: "the catalog's original value, unchanged"}
       n_rows:          {type: integer, note: "empty when unknown; never estimated"}
-      size_bytes:      {type: integer}
-      size_category:   {type: enum, values: ["n<1K", "1K<n<10K", "10K<n<100K", "100K<n<1M", "1M<n<10M", "10M<n<100M", "100M<n<1B", "1B<n<10B", "10B<n<100B", "100B<n<1T", "n>1T"]}
-      license_hub:     {type: string, note: "license as written on the Hub or the source page; empty when there is none"}
-      license_spdx:    {type: enum_file, file: vocab/licenses.csv, column: license_spdx, required: true}
+      size_bytes:      {type: integer, note: "catalog size_kB x 1000"}
+      size_category:   {type: enum, values: ["n<1K", "1K<n<10K", "10K<n<100K", "100K<n<1M", "1M<n<10M", "10M<n<100M", "100M<n<1B", "1B<n<10B", "10B<n<100B", "100B<n<1T", "n>1T"], note: "from n_rows"}
+      license_catalog: {type: string, note: "the catalog's original value, unchanged"}
+      license_hub:     {type: string, note: "license tag on the Hub, filled in T-17; empty when there is none"}
+      license_spdx:    {type: list, file: vocab/spdx_ids.txt, also_pattern: '^LicenseRef-[A-Za-z0-9.\-]+$', required: true,
+                        note: "SPDX ids of the catalog value; LicenseRef-<name> for licenses without one; NOASSERTION when not stated"}
       paper:           {type: string, note: "arXiv id, DOI or URL of a linked paper"}
       description:     {type: string}
       catalog_synthetic_label: {type: enum, values: [real, semi-synthetic, synthetic], note: "the catalog's first guess, kept unchanged"}
+      catalog_note:    {type: string, note: "the catalog's note column, unchanged"}
+      catalog_flag:
+        type: list
+        values:
+          - remove_suggested        # whole row marked red in the sheet (agreed 7 Dec 2026: most likely to be removed)
+          - license_problem         # license cell marked orange in the mk sheet ("should be removed")
+          - overlaps_other_entries  # marked yellow: a collection that contains other listed entries
+          - duplicate_in_sheet      # same entry and subset appear more than once in the same sheet
+      cleaning_note:   {type: string, note: "what the cleaning script changed or could not read"}
       label_changed_reason: {type: string, note: "required when T-16 changes a Croatian catalog value"}
 
   labels:

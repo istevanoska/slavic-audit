@@ -50,6 +50,10 @@ def main():
         f.write(f"# Hub task_categories, retrieved {retrieved}, plus: {', '.join(EXTRA_TASKS)}\n")
         f.write("\n".join(tasks) + "\n")
 
+    with open(OUT / "spdx_ids.txt", "w", encoding="utf-8") as f:
+        f.write(f"# SPDX license list {spdx['licenseListVersion']}, retrieved {retrieved}, plus NOASSERTION and NONE\n")
+        f.write("\n".join(sorted(spdx_ids.values()) + ["NOASSERTION", "NONE"]) + "\n")
+
     with open(OUT / "licenses.csv", "w", encoding="utf-8", newline="") as f:
         w = csv.writer(f)
         w.writerow(["license_hub", "license_spdx", "kind"])

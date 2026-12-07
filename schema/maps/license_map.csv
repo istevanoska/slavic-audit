@@ -1,0 +1,62 @@
+catalog_value,license_spdx,rows
+cc-by-4.0,CC-BY-4.0,214
+cc-by-sa-4.0,CC-BY-SA-4.0,188
+apache-2.0,Apache-2.0,145
+,NOASSERTION,138
+cc0-1.0,CC0-1.0,106
+cc-by-sa-3.0,CC-BY-SA-3.0,97
+mit,MIT,89
+unknown,NOASSERTION,63
+other,LicenseRef-other,50
+cc-by-nc-4.0,CC-BY-NC-4.0,45
+gfdl,LicenseRef-GFDL-unversioned,44
+odc-by,ODC-By-1.0,38
+cc-0,CC0-1.0,31
+cc-by-nc-sa-4.0,CC-BY-NC-SA-4.0,29
+cc-by-2.0,CC-BY-2.0,25
+not-explicitly-listed,NOASSERTION,15
+cc,LicenseRef-CC-unversioned,13
+cc-by-nc-nd-4.0,CC-BY-NC-ND-4.0,12
+cc-by-3.0,CC-BY-3.0,9
+odbl,ODbL-1.0,9
+not specified,NOASSERTION,8
+cc-by-nc,LicenseRef-CC-BY-NC-unversioned,6
+freely-available,LicenseRef-freely-available,5
+gpl-3.0,GPL-3.0,5
+mpl-2.0,MPL-2.0,5
+agpl-3.0,AGPL-3.0,4
+cc-by-nc-sa-3.0,CC-BY-NC-SA-3.0,4
+cc0-no rights reserved,CC0-1.0,4
+ms-pl,MS-PL,4
+not-listed,NOASSERTION,4
+bsd-3-clause,BSD-3-Clause,3
+cc by-sa 4.0,CC-BY-SA-4.0,3
+unspecified,NOASSERTION,3
+cc by-nc-sa 4.0,CC-BY-NC-SA-4.0,2
+cc-by,LicenseRef-CC-BY-unversioned,2
+cc-by-2.5,CC-BY-2.5,2
+cc0,CC0-1.0,2
+aca-id-by-inf-nored,LicenseRef-ACA-ID-BY-INF-NORED,1
+afl-3.0,AFL-3.0,1
+bigscience-openrail-m,LicenseRef-bigscience-openrail-m,1
+bsd-2-clause,BSD-2-Clause,1
+cc by-sa 3.0,CC-BY-SA-3.0,1
+cc-by-nc-3.0,CC-BY-NC-3.0,1
+cc-licensed,LicenseRef-CC-unversioned,1
+cc0/public domain,CC0-1.0,1
+custom ecdc terms of use,LicenseRef-ECDC-TM-Terms-of-Use,1
+etalab-2.0,etalab-2.0,1
+eupl-1.1,EUPL-1.1,1
+eupl-1.2,EUPL-1.2,1
+gated,NOASSERTION,1
+jrc-names-eula,LicenseRef-JRC-Names-EULA,1
+mc4,NOASSERTION,1
+meta dataset research license,LicenseRef-Meta-Dataset-Research-License,1
+mixed,LicenseRef-mixed,1
+mixed-various,LicenseRef-mixed,1
+multext-east licence,LicenseRef-MULTEXT-East,1
+oscar,NOASSERTION,1
+osl-3.0,OSL-3.0,1
+public-domain,LicenseRef-public-domain,1
+qcri,LicenseRef-QCRI-open,1
+ud-2.7,LicenseRef-UD-2.7,1

@@ -1,0 +1,150 @@
+catalog_value,dataset_type,rows
+translation,parallel_corpus,251
+,unknown,235
+miscellaneous,unknown,148
+REAL,unknown,110
+language_model,text_corpus,109
+speech,speech,69
+ner,labeled_dataset,40
+benchmark,benchmark,37
+text_classification,labeled_dataset,35
+Parallel Corpus,parallel_corpus,25
+question_answering,labeled_dataset,18
+instruction,instruction,17
+language_modeling,text_corpus,15
+lexicon,lexical_resource,15
+reading_comprehension,benchmark,12
+Text,text_corpus,10
+sentiment,labeled_dataset,10
+multimodal,multimodal,8
+sentiment_analysis,labeled_dataset,8
+Parallel Corpus / Multilingual NLP,parallel_corpus,7
+SEMI-SYNTHETIC,unknown,7
+embeddings,lexical_resource,7
+morphology,labeled_dataset,7
+news,text_corpus,7
+Question Answering,labeled_dataset,6
+educational,text_corpus,6
+Parallel Text,parallel_corpus,5
+syntax,labeled_dataset,5
+Audio,speech,4
+Pretraining /Parallel corpus,parallel_corpus,4
+SYNTHETIC,unknown,4
+annotated,labeled_dataset,4
+named_entity_recognition,labeled_dataset,4
+terminology,lexical_resource,4
+Speech,speech,3
+monolingual,text_corpus,3
+quality_estimation,labeled_dataset,3
+text_generation,unknown,3
+Bulgarian joke / humor corpus in Alpaca instruction-tuning format,instruction,2
+Dependency parsing treebank (Enhanced Universal Dependencies),labeled_dataset,2
+Instruction Tuning / Text Generation,instruction,2
+Pretraining / Parallel Corpus,parallel_corpus,2
+computer_vision,multimodal,2
+database,other,2
+dictionary,lexical_resource,2
+image-captioning,multimodal,2
+multiple_choice_qa,benchmark,2
+video,multimodal,2
+Adult Content Text Corpus,text_corpus,1
+Annotated social media corpus (COVID-19 tweets),labeled_dataset,1
+Audio / Speech,speech,1
+Benchmark / Parallel corpus,benchmark,1
+Bulgarian dictionary QA corpus in Alpaca instruction-tuning format,instruction,1
+Bulgarian morphological dictionary / lexical resource,lexical_resource,1
+Child language acquisition corpus (CHILDES transcripts) for BabyLM pretraining,text_corpus,1
+Classification,labeled_dataset,1
+Conversation / Chat Dataset,dialogue,1
+Conversational/RLHF,preference,1
+Cross-lingual NLU/NLG benchmark (11 tasks),benchmark,1
+Cross-lingual instruction-tuning / chat dataset,instruction,1
+Grapheme-to-phoneme (G2P) / phonetic transcription dictionary,lexical_resource,1
+Instruction Tuning / Multitask NLP Dataset,instruction,1
+Instruction-following / fine-tuning dataset,instruction,1
+JSON,other,1
+Knowledge probing,benchmark,1
+Machine translation evaluation benchmark (news reference translations),benchmark,1
+Math reasoning benchmark,benchmark,1
+Medical instruction-tuning / conversational QA corpus,instruction,1
+Medical multiple-choice QA benchmark,benchmark,1
+Monolingual Corpus,text_corpus,1
+Morphosyntactic lexicon (inflectional),lexical_resource,1
+Multi-turn cross-lingual instruction-tuning dataset,instruction,1
+Multilingual Subtitles / NLP Corpus,parallel_corpus,1
+Multilingual machine translation benchmark,benchmark,1
+Multilingual multimodal VQA benchmark (culturally grounded),benchmark,1
+Multilingual multimodal instruction-tuning dataset,instruction,1
+Multilingual named entity lexicon (person and organisation names),lexical_resource,1
+Multilingual parallel corpus (EU legal text),parallel_corpus,1
+Multilingual parallel corpus (EU press releases 2000–2020),parallel_corpus,1
+Multilingual parallel corpus / Translation Memory (EU legal texts — Acquis Communautaire),parallel_corpus,1
+"Multilingual parallel corpus / Translation Memory (EU legal texts — Acquis Communautaire, 2015)",parallel_corpus,1
+Multilingual parallel corpus / Translation Memory (education & culture domain),parallel_corpus,1
+Multilingual parallel corpus / Translation Memory (public health domain),parallel_corpus,1
+Multilingual parallel corpus — EU Official Journal documents (Acquis Communautaire),parallel_corpus,1
+Multilingual religious text corpus,text_corpus,1
+Multilingual speech benchmark (ASR + Speech Translation + Speech Summarization),benchmark,1
+"Multimodal image corpus — object detection, segmentation, and multilingual image captioning",multimodal,1
+Multimodal image-caption corpus (Wikipedia images),multimodal,1
+Multimodal speech corpus metadata (audio + video),multimodal,1
+Named Entity Recognition,labeled_dataset,1
+Natural Language Processing (Spellcheck Evaluation),benchmark,1
+News Text Corpus,text_corpus,1
+POS-tagged text corpus,labeled_dataset,1
+Parallel Corpus / Pretraining,parallel_corpus,1
+Parallel Corpus / Translation,parallel_corpus,1
+Parallel corpus (cultural heritage metadata — Europeana),parallel_corpus,1
+Parallel corpus (culture domain — cultural websites),parallel_corpus,1
+Parallel corpus (human rights domain — HRW website),parallel_corpus,1
+Parallel corpus (justice/law domain — advocacy and law websites),parallel_corpus,1
+Parallel corpus (scientific research domain — university & research institute websites),parallel_corpus,1
+Parallel scientific text corpus,parallel_corpus,1
+Parallel translation corpus,parallel_corpus,1
+"Parallel translation corpus / Translation Memory (COVID-19 health domain, multilingual websites)",parallel_corpus,1
+Parallel translation corpus / Translation Memory (EU COVID-19 coronavirus response content),parallel_corpus,1
+Parallel translation corpus / Translation Memory (EU COVID-19 legal texts),parallel_corpus,1
+Parallel translation corpus / Translation Memory (EU medical domain publications),parallel_corpus,1
+Parallel translation corpus / Translation Memory (EU medical domain),parallel_corpus,1
+Parallel translation corpus / Translation Memory (EU press corner — COVID-19),parallel_corpus,1
+Parallel translation corpus / Translation Memory (Wikipedia health & COVID-19 domain),parallel_corpus,1
+Parallel translation corpus / Translation Memory (health domain),parallel_corpus,1
+"Parallel translation corpus / Translation Memory (workplace health & safety, Swedish origin)",parallel_corpus,1
+Parliamentary debates corpus (comparable multilingual),text_corpus,1
+Phonetic corpus — forced-aligned speech with IPA lexicons (derived from Common Voice),speech,1
+Pretraining corpus (web + Wikipedia crawl),text_corpus,1
+Pretraining corpus (web crawl),text_corpus,1
+"Pretraining corpus (web crawl, cleaned)",text_corpus,1
+Pretraining corpus (web text),text_corpus,1
+Product database (food & cosmetics),other,1
+"Scientific papers corpus (open access, HAL archive)",text_corpus,1
+Sentiment,labeled_dataset,1
+Single-turn cross-lingual instruction-tuning dataset,instruction,1
+Speech / Audio Dataset,speech,1
+Speech corpus (crowd-sourced voice recordings),speech,1
+Text Classification,labeled_dataset,1
+Text Corpus / Wikipedia Dump,text_corpus,1
+Text Quality / Preference Ratings Dataset,preference,1
+Token Classification / Part-of-Speech Tagging,speech,1
+Toxicity / content moderation dataset,labeled_dataset,1
+Translation,parallel_corpus,1
+Translation preference dataset (DPO/RLHF),preference,1
+Web Archive / UI Understanding,multimodal,1
+Wikipedia dump corpus,text_corpus,1
+Word list / lexical resource,lexical_resource,1
+biomedical,text_corpus,1
+classification,labeled_dataset,1
+emotion_classification,labeled_dataset,1
+generation,unknown,1
+legal,text_corpus,1
+news-articles-summarization,labeled_dataset,1
+open_domain_qa,unknown,1
+paraphrase,labeled_dataset,1
+parsing,labeled_dataset,1
+preference,preference,1
+qa,labeled_dataset,1
+semantic_similarity_classififcation,labeled_dataset,1
+sentiment_classification,labeled_dataset,1
+speech_recognition,speech,1
+text-classification,labeled_dataset,1
+text2text-generation,labeled_dataset,1

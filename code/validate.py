@@ -32,12 +32,18 @@ def allowed(spec):
     return None
 
 
+def is_allowed(v, spec, allowed_values):
+    if allowed_values is not None and v in allowed_values:
+        return True
+    return "also_pattern" in spec and re.match(spec["also_pattern"], v) is not None
+
+
 def check_cell(value, spec, allowed_values):
     t = spec["type"]
     if t in ("enum", "enum_file"):
-        return value in allowed_values or f"not an allowed value"
+        return is_allowed(value, spec, allowed_values) or "not an allowed value"
     if t == "list":
-        bad = [v for v in value.split(";") if v not in allowed_values]
+        bad = [v for v in value.split(";") if not is_allowed(v, spec, allowed_values)]
         return not bad or f"not allowed: {bad}"
     if t == "integer":
         return bool(re.fullmatch(r"-?\d+", value)) or "not an integer"
