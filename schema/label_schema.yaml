@@ -87,6 +87,7 @@ tables:
           - license_problem         # license cell marked orange in the mk sheet ("should be removed")
           - overlaps_other_entries  # marked yellow: a collection that contains other listed entries
           - duplicate_in_sheet      # same entry and subset appear more than once in the same sheet
+          - not_a_dataset           # the row is not a dataset, e.g. an annotator's bookmark (sr row 81 "do tuka sum")
       cleaning_note:   {type: string, note: "what the cleaning script changed or could not read"}
       label_changed_reason: {type: string, note: "required when T-16 changes a Croatian catalog value"}
 
