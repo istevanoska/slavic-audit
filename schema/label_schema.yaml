@@ -1,0 +1,115 @@
+# T-04: label format. DRAFT v0.1, 7 December 2026, for review by the team.
+#
+# Two tables use this schema:
+#   catalog  one row per dataset x language: the cleaned catalog and the full list (T-12 to T-17)
+#   labels   one row per evaluation item x labeler: the four labels with evidence (T-18 to T-46)
+#
+# Column types: string, integer, boolean, date (YYYY-MM-DD), datetime (ISO 8601),
+# enum (one value from `values`), enum_file (one value from the listed file),
+# list (several values joined with ";", each checked like an enum).
+# `required: true` means the cell may not be empty.
+# Validate a table with: python code/validate.py <table.csv> <catalog|labels>
+
+version: 0.1
+
+shared_values:
+  language: &language [bg, hr, mk, sl, sr, bs, cnr, sh]   # sh = Serbo-Croatian tag (sh or hbs on the Hub)
+  script: &script [Cyrl, Latn, mixed, unknown]
+  evidence_basis: &evidence [card, external, data, none]
+  # card      the value is stated on the dataset card
+  # external  backed by another source: paper, website, the source dataset's card
+  # data      judged by reading the data
+  # none      no evidence; the value must then be `unknown`
+
+tables:
+
+  catalog:
+    key: [entry_id, language]
+    columns:
+      entry_id:        {type: string, required: true, note: "repo_id for Hub entries, the URL for others"}
+      language:        {type: enum, values: *language, required: true}
+      in_catalog:      {type: boolean, required: true, note: "listed in one of the five catalog sheets"}
+      catalog_sheet:   {type: enum, values: [bg, hr, mk, sl, sr], note: "empty if not in the catalog"}
+      host:            {type: enum, values: [huggingface, clarin.si, github, jrc, zenodo, other], required: true}
+      repo_id:         {type: string, pattern: '^[^/\s]+/[^/\s]+$', note: "Hub entries only"}
+      url:             {type: string, pattern: '^https?://', required: true}
+      revision:        {type: string, pattern: '^[0-9a-f]{40}$', note: "Hub commit hash (T-10)"}
+      revision_missing_reason: {type: string, note: "required when a Hub entry has no revision"}
+      link_status:     {type: enum, values: [ok, gated, auth_required, renamed, dead], required: true}
+      renamed_to:      {type: string, note: "new repo_id or URL when link_status = renamed"}
+      gated:           {type: enum, values: ["false", auto, manual]}
+      created_at:      {type: datetime, note: "Hub upload date, not the date the data was made"}
+      downloads:       {type: integer}
+      n_language_tags: {type: integer}
+      language_tags:   {type: string, note: "Hub language tags joined with ;"}
+      subsets:         {type: string, note: "subset (config) names joined with ;"}
+      columns:         {type: string, note: "name:type pairs joined with ;, e.g. text:string;label:int64"}
+      modality:        {type: list, values: [text, audio, image, video, tabular, document, multimodal, other]}
+      dataset_type:
+        type: enum
+        required: true
+        values:
+          - monolingual_corpus   # running text, e.g. web, news, Wikipedia
+          - parallel_corpus      # aligned text in two or more languages
+          - labeled_dataset      # text with task labels, meant for training
+          - benchmark            # meant for evaluation, e.g. a test suite or exam set
+          - instruction          # prompt-response pairs for fine-tuning
+          - preference           # ranked or chosen/rejected responses
+          - dialogue             # multi-turn conversations
+          - lexical_resource     # lexicon, dictionary, word list, embeddings
+          - speech               # audio with or without transcripts
+          - other
+          - unknown
+      task:            {type: enum_file, file: vocab/hub_task_categories.txt, required: true}
+      task_secondary:  {type: list, file: vocab/hub_task_categories.txt}
+      n_rows:          {type: integer, note: "empty when unknown; never estimated"}
+      size_bytes:      {type: integer}
+      size_category:   {type: enum, values: ["n<1K", "1K<n<10K", "10K<n<100K", "100K<n<1M", "1M<n<10M", "10M<n<100M", "100M<n<1B", "1B<n<10B", "10B<n<100B", "100B<n<1T", "n>1T"]}
+      license_hub:     {type: string, note: "license as written on the Hub or the source page; empty when there is none"}
+      license_spdx:    {type: enum_file, file: vocab/licenses.csv, column: license_spdx, required: true}
+      paper:           {type: string, note: "arXiv id, DOI or URL of a linked paper"}
+      description:     {type: string}
+      catalog_synthetic_label: {type: enum, values: [real, semi-synthetic, synthetic], note: "the catalog's first guess, kept unchanged"}
+      label_changed_reason: {type: string, note: "required when T-16 changes a Croatian catalog value"}
+
+  labels:
+    key: [item_id, labeler]
+    unit_note: >
+      Card information is labeled once per repository and language.
+      Text is labeled once per repository, subset and language, so item_id names all three.
+    columns:
+      item_id:      {type: string, required: true, note: "<repo_id>|<subset>|<language>"}
+      repo_id:      {type: string, required: true}
+      revision:     {type: string, pattern: '^[0-9a-f]{40}$', required: true}
+      subset:       {type: string, required: true, note: "'default' when the repo has one subset"}
+      language:     {type: enum, values: *language, required: true}
+      labeler:      {type: string, required: true, note: "student id, or 'adjudicated' for the settled value"}
+      guide_version: {type: string, required: true}
+      labeled_on:   {type: date, required: true}
+      minutes:      {type: integer, required: true, note: "time spent on this item"}
+      script:       {type: enum, values: *script, required: true}
+
+      text_origin:                {type: enum, values: [human, generated, mixed, unknown], required: true}
+      text_origin_evidence:       {type: enum, values: *evidence, required: true}
+      text_origin_card:           {type: enum, values: [human, generated, mixed, undisclosed], required: true}
+      text_origin_note:           {type: string, required: true}
+
+      translation_status:          {type: enum, values: [original, human_translated, machine_translated, mixed, unknown], required: true}
+      translation_status_evidence: {type: enum, values: *evidence, required: true}
+      translation_status_card:     {type: enum, values: [original, human_translated, machine_translated, mixed, undisclosed], required: true}
+      translation_status_note:     {type: string, required: true}
+
+      annotation_origin:          {type: enum, values: [human, automatic, absent, mixed, unknown], required: true}
+      annotation_origin_evidence: {type: enum, values: *evidence, required: true}
+      annotation_origin_card:     {type: enum, values: [human, automatic, absent, mixed, undisclosed], required: true}
+      annotation_origin_note:     {type: string, required: true}
+
+      source_family:          {type: string, required: true, note: "an id from the source family table (T-26), or 'unknown'"}
+      source_family_evidence: {type: enum, values: *evidence, required: true}
+      source_family_card:     {type: string, required: true, note: "family id the card names, or 'undisclosed'"}
+      source_family_note:     {type: string, required: true}
+
+    rules:
+      - "If <label>_evidence is none, <label> must be unknown."
+      - "<label>_card records only what the card says. A silent card is undisclosed and is not counted as wrong."
+      - "A tool's output (language ID, MT detector) may point to items to check but is never the label value."
