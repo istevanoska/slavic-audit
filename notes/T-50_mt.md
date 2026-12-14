@@ -19,3 +19,17 @@ B) Translate the passage too.
 
 B gives a fully machine-translated item, but the passages come from FLORES,
 which NLLB was evaluated on, so its passage translations may be too good.
+
+## Test: 5 questions, English -> Macedonian (14 Dec 2026, Colab T4)
+Method: each question and each answer translated separately with NLLB-200 3.3B.
+
+Errors found:
+- Place name translated: "Bordentown" -> "Граничниот град" (answer no longer matches the passage).
+- Meaning changed: "So the image fills the screen" -> "Значи сликата..." (purpose lost).
+- Wrong word: "bellows" -> "мет" (should be "мевот"); "keys" -> "клучевите" (should be "дирките").
+- "passage" -> "стих" (verse) in every question.
+- Short answers lose context: "More speed" -> "Побрзај!".
+
+Conclusion: errors are normal MT errors, which is what H4 measures. We keep them and do not fix them.
+Same method for all five languages.
+
