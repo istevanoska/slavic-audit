@@ -2,6 +2,11 @@
 
 Code, notes, and small data files for the study. Large files and the Python environment live on the CPU VM `vezilka-explore` in `/data/slavic-audit`.
 
+## Team
+
+- Ilina Stevanoska
+- Petar Iliev
+
 ## Layout
 
 | Path | Contents |
