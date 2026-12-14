@@ -33,3 +33,10 @@ Errors found:
 Conclusion: errors are normal MT errors, which is what H4 measures. We keep them and do not fix them.
 Same method for all five languages.
 
+## Test: 5 questions, English -> Serbian (srp_Cyrl)
+Output is Cyrillic (confirmed). Only "DVD" stays Latin.
+Errors found:
+- Russian letter in output: "ударяте" (я is not Serbian).
+- Mixed ijekavian/ekavian forms: "Умјењите" next to "Према".
+- Answer-changing: "Partially cut subtitles" -> "Деоносни превод"; "Cut borders" -> "Ограничења".
+- Same as Macedonian: "Bordentown" -> "Гранични град", "So..." -> "Дакле...".
