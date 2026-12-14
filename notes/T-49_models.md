@@ -10,3 +10,16 @@
 | Qwen3 8B | 8B | Apache 2.0 | yes, 119 langs (mk, bs listed; check rest) | ~16 GB | Qwen/Qwen3-8B |
 | Ministral 3 8B Instruct | 8B | Apache 2.0 (check card) | hr, sr yes; bg, mk, sl not listed | ~16 GB | (search "Ministral-3-8B" on Hub) |
 | YugoGPT | 7.2B | Apache 2.0 | bs, hr, sr (base model) | ~15 GB | gordicaleksa/YugoGPT |
+| domestic-yak 8B Instruct | 8B | Llama 3.1 license | mk (from Llama 3.1 8B) | ~16 GB | LVSTCK/domestic-yak-8B-instruct |
+| MKLLM 7B Instruct | 7B | CC-BY-NC-SA 4.0 (non-commercial) | mk, en (from Mistral 7B) | ~14 GB | trajkovnikola/MKLLM-7B-Instruct |
+| BgGPT Gemma-2 9B IT | 9B | Gemma terms | bg, en (from Gemma 2 9B) | ~18 GB | INSAIT-Institute/BgGPT-Gemma-2-9B-IT-v1.0 |
+| GaMS3 12B Instruct | 11.8B | Gemma terms | sl, en, sr, hr, bs (from Gemma 3 12B) | ~25 GB | cjvt/GaMS3-12B-Instruct |
+| Gemma 3 12B it | 12B | Gemma terms (gated) | check card | ~24 GB | google/gemma-3-12b-it |
+
+
+## Why these models
+- General models: Llama 3.1, Qwen2.5, Qwen3, Gemma 2, Gemma 3, Mistral 7B, Ministral 3, EuroLLM.
+- Language-adapted pairs (same base, adapted to one language):
+  Llama 3.1 8B -> domestic-yak (mk); Mistral 7B -> MKLLM (mk), YugoGPT (bcs);
+  Gemma 2 9B -> BgGPT (bg); Gemma 3 12B -> GaMS3 (sl).
+- Memory column is a bf16 estimate; real use needs to be checked on the cluster.
