@@ -18,3 +18,8 @@ Notes:
 - Slovenian has no native exam set, only Global PIQA (as in the plan).
 
 
+## Check: all native benchmarks load through code/eval_mc.py (Qwen2.5-0.5B-Instruct, 15 Dec 2026)
+EXAMS bg 26.0, hr 29.1, mk 30.4, sr 26.2 | INCLUDE bg 26.7, hr 28.2, mk 29.2, sr 25.5 |
+Global PIQA bg 45.0, hr 45.0, mk 52.0, sl 48.0, sr 54.0 (near chance for a 0.5B model, as expected).
+Total items: 7,589.
+
