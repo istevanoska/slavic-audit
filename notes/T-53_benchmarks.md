@@ -23,3 +23,9 @@ EXAMS bg 26.0, hr 29.1, mk 30.4, sr 26.2 | INCLUDE bg 26.7, hr 28.2, mk 29.2, sr
 Global PIQA bg 45.0, hr 45.0, mk 52.0, sl 48.0, sr 54.0 (near chance for a 0.5B model, as expected).
 Total items: 7,589.
 
+
+## Belebele in the common format
+Script: code/prepare_belebele.py -> data/benchmarks/belebele_human.jsonl (en, bg, hr, mk, sl, sr; 900 each; not in git, rebuild with the script).
+Has a "passage" field; code/eval_mc.py puts it first as "P: ...".
+Check: eval_mc builds the same prompt as the T-52 code for all 1800 en+mk items, so the scores match the lm-evaluation-harness check.
+
