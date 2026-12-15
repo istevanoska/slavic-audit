@@ -15,7 +15,8 @@ LETTERS = "ABCDE"
 letter_ids = [tok.encode(" " + L, add_special_tokens=False)[-1] for L in LETTERS]
 
 def prompt(x):
-    lines = [f"Q: {x['question']}"]
+    lines = [f"P: {x['passage']}"] if x.get("passage") else []
+    lines += [f"Q: {x['question']}"]
     lines += [f"{LETTERS[i]}: {c}" for i, c in enumerate(x["choices"])]
     return "\n".join(lines) + "\nAnswer:"
 
