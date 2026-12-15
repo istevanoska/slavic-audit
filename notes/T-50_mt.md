@@ -40,3 +40,10 @@ Errors found:
 - Mixed ijekavian/ekavian forms: "Умјењите" next to "Према".
 - Answer-changing: "Partially cut subtitles" -> "Деоносни превод"; "Cut borders" -> "Ограничења".
 - Same as Macedonian: "Bordentown" -> "Гранични град", "So..." -> "Дакле...".
+
+
+## Full translation: questions + answers (15 Dec 2026, Colab T4)
+Script: code/mt_belebele_qa.py -> data/mt/belebele_mt_qa_<lang>.jsonl (5 files, 900 items each).
+NLLB-200 3.3B, fp16, greedy, batch 32; question and each answer translated separately.
+Checks: 0 empty translations; hr and sl have no Cyrillic; Latin words in bg/mk/sr: 99/73/27 of 4,500 texts (names, abbreviations).
+Passages not added yet.
