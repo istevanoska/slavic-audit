@@ -1,4 +1,5 @@
 import sys, json, torch
+import os
 from collections import defaultdict
 from transformers import AutoTokenizer, AutoModelForCausalLM
 
@@ -24,12 +25,22 @@ def predict(x):
     logits = model(**ids).logits[0, -1]
     return int(torch.argmax(logits[letter_ids[:len(x["choices"])]]))
 
+os.makedirs("results/items", exist_ok=True)
+safe = model_name.replace("/", "__")
+bench = os.path.basename(data_file).replace(".jsonl", "")
+out_path = f"results/items/{safe}__{bench}.jsonl"
+
 score = defaultdict(lambda: [0, 0])
-for x in items:
-    key = (x["source"], x["lang"])
-    score[key][0] += predict(x) == x["answer"]
-    score[key][1] += 1
+with open(out_path, "w", encoding="utf-8") as f:
+    for i, x in enumerate(items):
+        pred = predict(x)
+        ok = int(pred == x["answer"])
+        f.write(json.dumps({"model": model_name, "source": x["source"], "lang": x["lang"],
+                            "item": i, "pred": pred, "correct": ok}) + "\n")
+        key = (x["source"], x["lang"])
+        score[key][0] += ok
+        score[key][1] += 1
 
 for (source, lang), (c, n) in sorted(score.items()):
     print(f"{model_name}\t{source}\t{lang}\t{n}\t{c / n:.4f}")
-
+print("saved", out_path)
