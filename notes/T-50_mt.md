@@ -46,4 +46,10 @@ Errors found:
 Script: code/mt_belebele_qa.py -> data/mt/belebele_mt_qa_<lang>.jsonl (5 files, 900 items each).
 NLLB-200 3.3B, fp16, greedy, batch 32; question and each answer translated separately.
 Checks: 0 empty translations; hr and sl have no Cyrillic; Latin words in bg/mk/sr: 99/73/27 of 4,500 texts (names, abbreviations).
-Passages not added yet.
+Passages: see the test file below.
+
+
+## Test file (option A: human passage + MT question and answers)
+Script: code/prepare_belebele_mt.py -> data/benchmarks/belebele_mt.jsonl (900 per language; not in git, rebuild with the script).
+Belebele rows are not in the same order in every language, so items are matched by (link, question_number), not by position.
+The correct answer was checked to be the same in the English and target-language version of every item.
