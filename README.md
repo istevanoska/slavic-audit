@@ -7,6 +7,7 @@ Code, notes, and small data files for the study. Large files and the Python envi
 - Ilina Stevanoska
 - Petar Iliev
 - Luka Funa
+- Filip Hadjievski
 
 ## Layout
 
