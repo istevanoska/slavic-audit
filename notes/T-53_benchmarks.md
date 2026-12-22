@@ -29,3 +29,10 @@ Script: code/prepare_belebele.py -> data/benchmarks/belebele_human.jsonl (en, bg
 Has a "passage" field; code/eval_mc.py puts it first as "P: ...".
 Check: eval_mc builds the same prompt as the T-52 code for all 1800 en+mk items, so the scores match the lm-evaluation-harness check.
 
+
+## Machine-translated ARC-Challenge (22 Dec 2026, Colab T4)
+Source: allenai/ai2_arc, ARC-Challenge, test split (1,172 items), translated from English.
+Script: code/mt_arc.py -> data/mt/arc_mt_<lang>.jsonl, joined into data/benchmarks/arc_mt.jsonl (5,860 items).
+NLLB-200 3.3B, fp16, greedy, batch 32; question and each option translated separately, same as Belebele.
+Why our own translation: one translator for all five languages keeps the comparison fair, and Serbian comes out in Cyrillic like the other tests.
+Checks: 1,172 items per language, 0 empty translations, no Cyrillic in hr and sl.
