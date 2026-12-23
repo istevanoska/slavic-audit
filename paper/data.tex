@@ -1,0 +1,96 @@
+% T-63: data and labeling sections. Draft, 23 December 2026.
+% \todo{...} marks numbers that do not exist yet. Do not submit with any left.
+\providecommand{\todo}[1]{\textbf{[TODO: #1]}}
+
+\section{Data}
+\label{sec:data}
+
+\paragraph{Hub harvest.}
+On 7 December 2026 we collected the metadata of every dataset repository on the Hugging Face Hub that carries a language tag for Bosnian, Bulgarian, Croatian, Macedonian, Montenegrin, Serbian, Slovenian, or Serbo-Croatian.
+We searched for both two-letter and three-letter codes, because 185 repositories use only a three-letter code such as \texttt{mkd}.
+A repository that lists both \texttt{mk} and \texttt{mkd} counts once for Macedonian.
+The harvest holds 2,053 repositories, and we fixed each one at its commit hash, so that later changes do not affect our results.
+
+\paragraph{Catalog.}
+We also use a catalog that was compiled by hand for five of the languages and has 1,386 rows, one per dataset, subset, and language.
+We mapped its task names to the Hub task tags and its licenses to SPDX identifiers, and we checked every link.
+The catalog adds datasets that are hosted outside the Hub, for example on CLARIN.SI.
+
+\paragraph{Full list.}
+Joining the two sources gives 2,117 datasets: 2,053 on the Hub and 64 outside it (Table~\ref{tab:full-list}).
+Of the repositories on the Hub, 588 are also in the catalog.
+We left out 131 catalog rows: 57 point to Hub repositories without any of our language tags, 33 have a dead link, 27 hold no Croatian text although they were listed for Croatian, 12 lead to a paper or a general page where we found no data, and 2 do not describe a dataset.
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{lrr}
+\hline
+\textbf{Language} & \textbf{Hub} & \textbf{Other hosts} \\
+\hline
+Bulgarian      & 1,096 & 1 \\
+Croatian       & 967   & 42 \\
+Slovenian      & 954   & 0 \\
+Serbian        & 879   & 0 \\
+Macedonian     & 542   & 22 \\
+Bosnian        & 517   & 0 \\
+Serbo-Croatian & 150   & 0 \\
+Montenegrin    & 22    & 0 \\
+\hline
+Datasets       & 2,053 & 64 \\
+\hline
+\end{tabular}
+\caption{Datasets in the full list. A dataset with several languages counts once in each of its rows, so the rows add up to more than the total.}
+\label{tab:full-list}
+\end{table}
+
+\section{Labeling}
+\label{sec:labeling}
+
+\paragraph{Labels.}
+We label one dataset, subset, and language at a time.
+Each item gets four labels.
+\emph{Text origin} says whether people or a system wrote the text.
+\emph{Translation status} says whether the text in this language is original, translated by people, or translated by a machine.
+\emph{Annotation origin} says who made the labels or answers that come with the text.
+\emph{Source family} names the source that most of the text comes from.
+The first three labels also allow \emph{mixed}, and all four allow \emph{unknown}.
+A translation does not change the text origin: a news article written by a person and translated by a machine has human text origin.
+
+\paragraph{Evidence.}
+Every label needs evidence: a statement on the dataset card, a paper or website, or the rows themselves.
+Without evidence the label is \emph{unknown}, and the output of a detection tool does not count as evidence.
+We record separately what the card states, so that we can measure how often a card leaves out a fact that can be found elsewhere.
+
+\paragraph{Trial.}
+Four students labeled the same 20 repositories, drawn at random from the harvest.
+The median time was \todo{T-23} minutes per item, and Krippendorff's $\alpha$ was between \todo{T-23} and \todo{T-23}.
+\todo{T-23: how many items were discussed before labeling, and the agreement without them}
+We then revised the guide for the cases where the labels differed.
+
+\paragraph{Evaluation set.}
+We drew \todo{T-25} datasets at random for each language from the full list, without the trial repositories, which gives \todo{T-25} items.
+Two students labeled each item without seeing each other's labels, and every pair of students shared the same number of items.
+A third student decided the cases where the two labels differed.
+All shares that we report are weighted by the number of datasets of each language.
+
+\paragraph{Agreement.}
+Table~\ref{tab:agreement} gives the agreement before the differences were settled.
+\todo{T-47: one or two sentences on the label with the lowest agreement and the values that were confused most}
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{lrr}
+\hline
+\textbf{Label} & \textbf{Same answer} & \textbf{$\alpha$ [95\% CI]} \\
+\hline
+Text origin        & \todo{} & \todo{} \\
+Translation status & \todo{} & \todo{} \\
+Annotation origin  & \todo{} & \todo{} \\
+Source family      & \todo{} & \todo{} \\
+\hline
+\end{tabular}
+\caption{Agreement between two students on the evaluation set, before differences were settled. Intervals come from 1,000 bootstrap draws over items.}
+\label{tab:agreement}
+\end{table}

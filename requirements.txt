@@ -7,4 +7,5 @@ huggingface_hub # repo metadata, file lists, gated access (T-10, T-11)
 datasets        # streaming text samples (T-22, T-32)
 numpy
 scipy           # confidence intervals, rank correlation (T-56, T-58)
+matplotlib      # figures (T-59, T-60)
 tqdm

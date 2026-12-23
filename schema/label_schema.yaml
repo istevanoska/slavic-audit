@@ -130,7 +130,7 @@ tables:
     columns:
       item_id:      {type: string, required: true, note: "<repo_id>|<subset>|<language>"}
       repo_id:      {type: string, required: true}
-      revision:     {type: string, pattern: '^[0-9a-f]{40}$', required: true}
+      revision:     {type: string, pattern: '^[0-9a-f]{40}$', note: "empty only for datasets outside the Hub"}
       subset:       {type: string, required: true, note: "'default' when the repo has one subset"}
       language:     {type: enum, values: *language, required: true}
       labeler:      {type: string, required: true, note: "student id, or 'adjudicated' for the settled value"}
