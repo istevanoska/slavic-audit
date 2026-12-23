@@ -116,7 +116,9 @@ The same two examples are in `guide/examples.csv`, in the format of the label fi
 
 ## File to hand in
 
-Copy `guide/label_template.csv` to `data/trial/labels_<your name>.csv`, one row per item, and check it before you push:
+For the trial (T-21), the 20 items are in `data/trial/trial_items.csv`. Copy `data/trial/labels_START.csv` to `data/trial/labels_<your name>.csv`; the item columns are already filled in. Do not push your file, or open another student's file, before all four are finished. If you have no access to a gated repository, label from the card and the links and say so in the note.
+
+Check the file before you push:
 
 ```bash
 /data/slavic-audit/env/venv/bin/python code/validate.py data/trial/labels_<your name>.csv labels
