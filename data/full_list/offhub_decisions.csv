@@ -1,0 +1,20 @@
+catalog_sheet,catalog_row,decision,data_url,note
+mk,179,no_data_found,,home page of OPUS; the corpora used are listed as their own rows
+mk,210,no_data_found,,journal article page; the site blocks automated checks and the catalog gives no data link
+hr,281,no_data_found,,ResearchGate page of the C-XNLI paper; no data found on the Hub or CLARIN.SI
+hr,282,no_data_found,,"the link is a 2013 paper on Croatian and Serbian lemmatization, not the BSNLP 2017 data"
+hr,284,no_data_found,,Sketch Engine page with no download; the corpus itself is row hr:306
+hr,285,data_found,https://www.clarin.si/repository/xmlui/handle/11356/1766,DIALECT-COPA on CLARIN.SI
+hr,286,data_found,https://www.clarin.si/repository/xmlui/handle/11356/1806,MaCoCu-hr 2.0 on CLARIN.SI
+hr,287,data_found,https://joint-research-centre.ec.europa.eu/language-technology-resources/eac-translation-memory_en,own page of the EAC translation memory
+hr,288,data_found,https://joint-research-centre.ec.europa.eu/language-technology-resources/ecdc-translation-memory_en,own page of the ECDC translation memory
+hr,290,data_found,https://www.clarin.si/repository/xmlui/handle/11356/1868,ParlaSent 1.0 on CLARIN.SI
+hr,291,no_data_found,,yu1Parl can only be searched in the CLARIN.SI concordancer
+hr,292,no_data_found,,CLASSLAWiki-hr can only be searched in the concordancer; the Wikipedia corpora it comes from are row mk:202
+hr,293,data_found,https://www.clarin.si/repository/xmlui/handle/11356/1814,MaCoCu-hr-en 2.0 on CLARIN.SI
+hr,296,data_found,https://huggingface.co/datasets/nvidia/Granary,Granary is on the Hub
+hr,300,no_data_found,,"arXiv paper with no data link; no data found on the Hub, CLARIN.SI or TakeLab"
+hr,319,no_data_found,,"home page of the FFZG language group, no direct link to the WordNet files"
+hr,324,no_data_found,,paper only
+hr,325,no_data_found,,arXiv paper with no link to the annotations
+hr,333,no_data_found,,"the paper gives takelab.fer.hr/data/clic, which returned 404 on 23 December 2026"

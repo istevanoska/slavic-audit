@@ -6,3 +6,5 @@ __pycache__/
 .DS_Store
 # raw harvest files are kept compressed in data/harvest/raw/
 data/harvest/raw_*.jsonl
+# built by code/prepare_belebele.py and code/prepare_belebele_mt.py
+data/benchmarks/belebele_*.jsonl

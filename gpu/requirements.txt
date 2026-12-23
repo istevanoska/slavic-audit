@@ -1,0 +1,7 @@
+# install torch first, in the build that matches the cluster's CUDA version
+transformers==5.27.1
+datasets==5.2.0
+accelerate==1.16.0
+sentencepiece
+protobuf
+scipy

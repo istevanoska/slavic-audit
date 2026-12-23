@@ -1,4 +1,4 @@
-# T-04: label format. v1.0, 7 December 2026. Decisions agreed with the team lead on 7 December 2026.
+# T-04: label format. v1.1, 23 December 2026 (v1.0: 7 December; added three catalog flags and the full_list table). Decisions agreed with the team lead on 7 December 2026.
 #
 # Two tables use this schema:
 #   catalog  one row per dataset x language: the cleaned catalog and the full list (T-12 to T-17)
@@ -10,7 +10,7 @@
 # `required: true` means the cell may not be empty.
 # Validate a table with: python code/validate.py <table.csv> <catalog|labels>
 
-version: 1.0
+version: 1.1
 
 shared_values:
   language: &language [bg, hr, mk, sl, sr, bs, cnr, sh]   # sh = Serbo-Croatian tag (sh or hbs on the Hub)
@@ -89,8 +89,38 @@ tables:
           - overlaps_other_entries  # marked yellow: a collection that contains other listed entries
           - duplicate_in_sheet      # same entry and subset appear more than once in the same sheet
           - not_a_dataset           # the row is not a dataset, e.g. an annotator's bookmark (sr row 81 "do tuka sum")
+          - language_not_found      # T-16: no Croatian found in the dataset
+          - subset_not_found        # T-16: the subset named in the sheet does not exist
+          - no_data_found           # T-17: the link leads to a paper or a general page and no data was found
       cleaning_note:   {type: string, note: "what the cleaning script changed or could not read"}
       label_changed_reason: {type: string, note: "required when T-16 changes a Croatian catalog value"}
+
+  full_list:   # T-17: the list we sample from, one row per dataset and language
+    key: [entry_id, language]
+    columns:
+      entry_id:        {type: string, required: true, note: "repo_id, or the URL for entries outside the Hub"}
+      language:        {type: enum, values: *language, required: true}
+      language_source: {type: enum, values: [tag, catalog, both], required: true, note: "tag = a Hub language tag; catalog = only our catalog says so"}
+      in_catalog:      {type: boolean, required: true}
+      in_harvest:      {type: boolean, required: true}
+      in_plan_tags:    {type: boolean, note: "False = found only through a three-letter code such as mkd"}
+      host:            {type: enum, values: [huggingface, clarin.si, github, jrc, zenodo, other], required: true}
+      host_domain:     {type: string}
+      repo_id:         {type: string}
+      url:             {type: string, pattern: '^https?://', required: true}
+      revision:        {type: string, pattern: '^[0-9a-f]{40}$'}
+      link_status:     {type: enum, values: [ok, gated, auth_required], required: true}
+      gated:           {type: enum, values: ["false", auto, manual]}
+      created_at:      {type: datetime}
+      downloads:       {type: integer}
+      n_language_tags: {type: integer}
+      catalog_rows:    {type: string, note: "sheet:row of every catalog row joined into this one"}
+      catalog_flag:    {type: list, values: [remove_suggested, license_problem, overlaps_other_entries, language_not_found, subset_not_found]}
+      dataset_type:    {type: string, required: true, note: "from the catalog; unknown for entries that only the harvest has"}
+      task:            {type: enum_file, file: vocab/hub_task_categories.txt, required: true}
+      license_hub:     {type: string}
+      license_spdx:    {type: string, note: "from the catalog; empty for entries that only the harvest has"}
+      paper:           {type: string}
 
   labels:
     key: [item_id, labeler]

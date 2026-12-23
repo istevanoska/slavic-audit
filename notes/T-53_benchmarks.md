@@ -36,3 +36,7 @@ Script: code/mt_arc.py -> data/mt/arc_mt_<lang>.jsonl, joined into data/benchmar
 NLLB-200 3.3B, fp16, greedy, batch 32; question and each option translated separately, same as Belebele.
 Why our own translation: one translator for all five languages keeps the comparison fair, and Serbian comes out in Cyrillic like the other tests.
 Checks: 1,172 items per language, 0 empty translations, no Cyrillic in hr and sl.
+
+## Update, 23 December 2026: ARC questions with several sentences
+
+NLLB-200 often translated only one sentence of a question. 610 of the 1,172 ARC questions have more than one sentence, and in about 300 to 370 per language the part that asks the question was lost.  translates these questions again, sentence by sentence. It needs a GPU and is the first step of . Do not use the current  for results before that.

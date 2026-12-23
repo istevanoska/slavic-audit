@@ -1,0 +1,132 @@
+catalog_sheet,catalog_row,entry_id,language,host,reason,note
+sr,81,do tuka sum,sr,none,not_a_dataset,
+sr,213,datatab/serbian-embeddings-visualization,sr,huggingface,dead_link,
+sr,262,YuRiVeRTi/V1Q,sr,huggingface,dead_link,
+sr,293,datatab/ParlaSpeech-RS-cleaned_final_full,sr,huggingface,dead_link,
+sr,297,suflaj/cultura-x-mini,sr,huggingface,dead_link,
+mk,113,PJMixers-Dev/Fundus-CC-2.5M,mk,huggingface,dead_link,
+mk,134,http://lcl.uniroma1.it/disambiguated-glosses/,mk,other,dead_link,
+mk,135,StephanAkkerman/frequency-words-2018,mk,huggingface,not_in_harvest,the Hub page has none of our language tags
+mk,137,whoisjones/fiNamed,mk,huggingface,dead_link,
+mk,179,https://opus.nlpl.eu/,mk,other,no_data_found,home page of OPUS; the corpora used are listed as their own rows
+mk,184,https://dumps.wikimedia.org/mkwiki/20250901/,mk,other,dead_link,
+mk,185,https://dumps.wikimedia.org/mkwiki/20250920/,mk,other,dead_link,
+mk,186,https://dumps.wikimedia.org/mkwiki/20251001/,mk,other,dead_link,
+mk,187,https://dumps.wikimedia.org/mkwiki/20251020/,mk,other,dead_link,
+mk,188,https://dumps.wikimedia.org/mkwiki/20251101/,mk,other,dead_link,
+mk,189,https://dumps.wikimedia.org/mkwiki/20251201/,mk,other,dead_link,
+mk,190,https://dumps.wikimedia.org/mkwiki/20251220/,mk,other,dead_link,
+mk,191,https://dumps.wikimedia.org/mkwiki/20260101/,mk,other,dead_link,
+mk,192,https://dumps.wikimedia.org/mkwiki/20260201/,mk,other,dead_link,
+mk,196,openeurollm/ArenaHard-EU-v0,mk,huggingface,not_in_harvest,the Hub page has none of our language tags
+mk,210,https://www.sciencedirect.com/science/article/pii/S2352340925010972,mk,other,no_data_found,journal article page; the site blocks automated checks and the catalog gives no data link
+hr,3,classla/ParlaSpeech-HR,hr,huggingface,not_in_harvest,the Hub page has none of our language tags
+hr,14,sepidmnorozy/Croatian_sentiment,hr,huggingface,not_in_harvest,the Hub page has none of our language tags
+hr,15,NathanRoll/TalkBank_CA_wM_Croatian,hr,huggingface,not_in_harvest,the Hub page has none of our language tags
+hr,18,shunyalabs/croatian-speech-dataset,hr,huggingface,not_in_harvest,the Hub page has none of our language tags
+hr,20,youssefkhalil320/charts-json-croatian,hr,huggingface,not_in_harvest,the Hub page has none of our language tags
+hr,71,Helsinki-NLP/opus_books,hr,huggingface,not_in_harvest,the Hub page has none of our language tags
+hr,72,Helsinki-NLP/opus_books,hr,huggingface,not_in_harvest,the Hub page has none of our language tags
+hr,75,Helsinki-NLP/europarl,hr,huggingface,language_not_found,T-16 found no Croatian in it; the repository stays in the list under its other languages
+hr,76,Helsinki-NLP/europarl,hr,huggingface,language_not_found,T-16 found no Croatian in it; the repository stays in the list under its other languages
+hr,89,Helsinki-NLP/news_commentary,hr,huggingface,not_in_harvest,the Hub page has none of our language tags
+hr,90,Helsinki-NLP/news_commentary,hr,huggingface,not_in_harvest,the Hub page has none of our language tags
+hr,91,Helsinki-NLP/opus_wikipedia,hr,huggingface,language_not_found,T-16 found no Croatian in it; the repository stays in the list under its other languages
+hr,92,Helsinki-NLP/opus_wikipedia,hr,huggingface,language_not_found,T-16 found no Croatian in it; the repository stays in the list under its other languages
+hr,93,Helsinki-NLP/emea,hr,huggingface,language_not_found,T-16 found no Croatian in it; the repository stays in the list under its other languages
+hr,94,Helsinki-NLP/emea,hr,huggingface,language_not_found,T-16 found no Croatian in it; the repository stays in the list under its other languages
+hr,101,wmt/wmt14,hr,huggingface,not_in_harvest,the Hub page has none of our language tags
+hr,102,wmt/wmt15,hr,huggingface,not_in_harvest,the Hub page has none of our language tags
+hr,103,wmt/wmt16,hr,huggingface,not_in_harvest,the Hub page has none of our language tags
+hr,104,wmt/wmt17,hr,huggingface,not_in_harvest,the Hub page has none of our language tags
+hr,105,wmt/wmt18,hr,huggingface,not_in_harvest,the Hub page has none of our language tags
+hr,106,wmt/wmt19,hr,huggingface,not_in_harvest,the Hub page has none of our language tags
+hr,107,wmt/wmt21,hr,huggingface,not_in_harvest,the Hub page has none of our language tags
+hr,108,wmt/wmt14-data,hr,huggingface,not_in_harvest,the Hub page has none of our language tags
+hr,109,wmt/wmt15-data,hr,huggingface,not_in_harvest,the Hub page has none of our language tags
+hr,110,wmt/wmt16-data,hr,huggingface,not_in_harvest,the Hub page has none of our language tags
+hr,111,wmt/wmt17-data,hr,huggingface,not_in_harvest,the Hub page has none of our language tags
+hr,112,wmt/wmt18-data,hr,huggingface,not_in_harvest,the Hub page has none of our language tags
+hr,113,wmt/wmt19-data,hr,huggingface,not_in_harvest,the Hub page has none of our language tags
+hr,114,wmt/news-commentary,hr,huggingface,not_in_harvest,the Hub page has none of our language tags
+hr,115,wmt/europarl,hr,huggingface,not_in_harvest,the Hub page has none of our language tags
+hr,116,wmt/wmt20_mlqe_task1,hr,huggingface,not_in_harvest,the Hub page has none of our language tags
+hr,117,wmt/wmt20_mlqe_task2,hr,huggingface,not_in_harvest,the Hub page has none of our language tags
+hr,118,wmt/wmt20_mlqe_task3,hr,huggingface,not_in_harvest,the Hub page has none of our language tags
+hr,119,wmt/wmt_t2t,hr,huggingface,not_in_harvest,the Hub page has none of our language tags
+hr,120,wmt/uncorpus,hr,huggingface,not_in_harvest,the Hub page has none of our language tags
+hr,121,wmt/wikititles,hr,huggingface,not_in_harvest,the Hub page has none of our language tags
+hr,122,mozilla-foundation/common_voice_7_0,hr,huggingface,dead_link,
+hr,123,mozilla-foundation/common_voice_8_0,hr,huggingface,dead_link,
+hr,124,mozilla-foundation/common_voice_9_0,hr,huggingface,dead_link,
+hr,125,mozilla-foundation/common_voice_10_0,hr,huggingface,dead_link,
+hr,126,mozilla-foundation/common_voice_11_0,hr,huggingface,dead_link,
+hr,127,mozilla-foundation/common_voice_11_0,hr,huggingface,dead_link,
+hr,128,mozilla-foundation/common_voice_11_0,hr,huggingface,dead_link,
+hr,129,mozilla-foundation/common_voice_11_0,hr,huggingface,dead_link,
+hr,130,mozilla-foundation/common_voice_12_0,hr,huggingface,dead_link,
+hr,131,mozilla-foundation/common_voice_12_0,hr,huggingface,dead_link,
+hr,132,mozilla-foundation/common_voice_12_0,hr,huggingface,dead_link,
+hr,133,mozilla-foundation/common_voice_12_0,hr,huggingface,dead_link,
+hr,134,mozilla-foundation/common_voice_13_0,hr,huggingface,not_in_harvest,the Hub page has none of our language tags
+hr,135,mozilla-foundation/common_voice_13_0,hr,huggingface,not_in_harvest,the Hub page has none of our language tags
+hr,136,mozilla-foundation/common_voice_13_0,hr,huggingface,not_in_harvest,the Hub page has none of our language tags
+hr,137,mozilla-foundation/common_voice_13_0,hr,huggingface,not_in_harvest,the Hub page has none of our language tags
+hr,138,mozilla-foundation/common_voice_14_0,hr,huggingface,dead_link,
+hr,139,fsicoli/common_voice_15_0,hr,huggingface,language_not_found,T-16 found no Croatian in it; the repository stays in the list under its other languages
+hr,140,fsicoli/common_voice_16_0,hr,huggingface,language_not_found,T-16 found no Croatian in it; the repository stays in the list under its other languages
+hr,141,fsicoli/common_voice_17_0,hr,huggingface,language_not_found,T-16 found no Croatian in it; the repository stays in the list under its other languages
+hr,142,fsicoli/common_voice_18_0,hr,huggingface,language_not_found,T-16 found no Croatian in it; the repository stays in the list under its other languages
+hr,143,fsicoli/common_voice_19_0,hr,huggingface,language_not_found,T-16 found no Croatian in it; the repository stays in the list under its other languages
+hr,144,fsicoli/common_voice_21_0,hr,huggingface,language_not_found,T-16 found no Croatian in it; the repository stays in the list under its other languages
+hr,145,fsicoli/common_voice_22_0,hr,huggingface,language_not_found,T-16 found no Croatian in it; the repository stays in the list under its other languages
+hr,146,eldad-akhaumere/common_voice_16_0,hr,huggingface,language_not_found,T-16 found no Croatian in it; the repository stays in the list under its other languages
+hr,147,yvfu/common_voice_21_0,hr,huggingface,language_not_found,T-16 found no Croatian in it; the repository stays in the list under its other languages
+hr,148,sarulab-speech/commonvoice22_sidon,hr,huggingface,language_not_found,T-16 found no Croatian in it; the repository stays in the list under its other languages
+hr,149,WhissleAI/Meta_STT_SLAVIC_CommonVoice,hr,huggingface,language_not_found,T-16 found no Croatian in it; the repository stays in the list under its other languages
+hr,166,CohereLabs/wikipedia-2023-11-embed-multilingual-v3,hr,huggingface,not_in_harvest,the Hub page has none of our language tags
+hr,182,a3lem/universal-dependencies-parquet,hr,huggingface,not_in_harvest,the Hub page has none of our language tags
+hr,183,allenai/c4,hr,huggingface,language_not_found,T-16 found no Croatian in it; the repository stays in the list under its other languages
+hr,187,oscar-corpus/OSCAR-2301,hr,huggingface,not_in_harvest,the Hub page has none of our language tags
+hr,190,bertin-project/mc4-sampling,hr,huggingface,language_not_found,T-16 found no Croatian in it; the repository stays in the list under its other languages
+hr,191,clemsadand/small_mc4,hr,huggingface,language_not_found,T-16 found no Croatian in it; the repository stays in the list under its other languages
+hr,206,agentlans/multilingual-sentences,hr,huggingface,language_not_found,T-16 found no Croatian in it; the repository stays in the list under its other languages
+hr,207,agentlans/high-quality-multilingual-sentences,hr,huggingface,language_not_found,T-16 found no Croatian in it; the repository stays in the list under its other languages
+hr,210,sentence-transformers/parallel-sentences-global-voices,hr,huggingface,language_not_found,T-16 found no Croatian in it; the repository stays in the list under its other languages
+hr,228,wecover/OPUS_GlobalVoices,hr,huggingface,language_not_found,T-16 found no Croatian in it; the repository stays in the list under its other languages
+hr,231,DBQ/Mr.Porter.Product.prices.Croatia,hr,huggingface,not_in_harvest,the Hub page has none of our language tags
+hr,232,zouhar/wmt-terminology-2023,hr,huggingface,not_in_harvest,the Hub page has none of our language tags
+hr,234,xuejun72/HR-VILAGE-3K3M,hr,huggingface,not_in_harvest,the Hub page has none of our language tags
+hr,235,TIGER-Lab/HRVideoBench,hr,huggingface,not_in_harvest,the Hub page has none of our language tags
+hr,236,SaffalPoosh/HR-VITON,hr,huggingface,not_in_harvest,the Hub page has none of our language tags
+hr,237,2y7c3/HR-VVT,hr,huggingface,not_in_harvest,the Hub page has none of our language tags
+hr,238,marianna13/improved_aesthetics_4.5plus-ultra-hr,hr,huggingface,not_in_harvest,the Hub page has none of our language tags
+hr,239,BrunoGR/HRECPW-Hispanic_Responses_for_Emotional_Classification_based_on_Plutchik_Wheel,hr,huggingface,not_in_harvest,the Hub page has none of our language tags
+hr,240,heegyu/HRC,hr,huggingface,not_in_harvest,the Hub page has none of our language tags
+hr,241,hrouhizadeh/BioWiC,hr,huggingface,not_in_harvest,the Hub page has none of our language tags
+hr,242,irenepap/en-it-hrs-data,hr,huggingface,not_in_harvest,the Hub page has none of our language tags
+hr,243,irenepap/en-it-small-hrs-data,hr,huggingface,not_in_harvest,the Hub page has none of our language tags
+hr,258,wmt/wmt10,hr,huggingface,not_in_harvest,the Hub page has none of our language tags
+hr,259,wmt/wmt13,hr,huggingface,not_in_harvest,the Hub page has none of our language tags
+hr,260,wmt/wmt22,hr,huggingface,dead_link,
+hr,262,haoranxu/X-ALMA-Parallel-Data,hr,huggingface,language_not_found,T-16 found no Croatian in it; the repository stays in the list under its other languages
+hr,263,haoranxu/X-ALMA-Preference,hr,huggingface,language_not_found,T-16 found no Croatian in it; the repository stays in the list under its other languages
+hr,266,classla/mak_na_konac,hr,huggingface,not_in_harvest,the Hub page has none of our language tags
+hr,267,classla/xlm-r-bertic-data,hr,huggingface,not_in_harvest,the Hub page has none of our language tags
+hr,268,nlpaueb/multi_eurlex,hr,huggingface,not_in_harvest,the Hub page has none of our language tags
+hr,272,mteb/tweet_sentiment_multilingual,hr,huggingface,not_in_harvest,the Hub page has none of our language tags
+hr,281,https://www.researchgate.net/publication/372918992_C-XNLI_Croatian_Extension_of_XNLI_Dataset,hr,other,no_data_found,ResearchGate page of the C-XNLI paper; no data found on the Hub or CLARIN.SI
+hr,282,https://aclanthology.org/W13-2408/,hr,other,no_data_found,"the link is a 2013 paper on Croatian and Serbian lemmatization, not the BSNLP 2017 data"
+hr,283,http://www.hnk.ffzg.hr/,hr,other,dead_link,
+hr,284,https://www.sketchengine.eu/riznica-croatian-corpus/,hr,other,no_data_found,Sketch Engine page with no download; the corpus itself is row hr:306
+hr,291,https://www.clarin.si/info/k-centre/faq4croatian/,hr,clarin.si,no_data_found,yu1Parl can only be searched in the CLARIN.SI concordancer
+hr,292,https://www.clarin.si/info/k-centre/faq4croatian/,hr,clarin.si,no_data_found,CLASSLAWiki-hr can only be searched in the concordancer; the Wikipedia corpora it comes from are row mk:202
+hr,298,facebook/xnli,hr,huggingface,language_not_found,T-16 found no Croatian in it; the repository stays in the list under its other languages
+hr,300,https://arxiv.org/abs/2305.08187,hr,other,no_data_found,"arXiv paper with no data link; no data found on the Hub, CLARIN.SI or TakeLab"
+hr,318,https://reldi.spur.uzh.ch/blog/croatian-lexicon/,hr,other,dead_link,
+hr,319,http://nlp.ffzg.hr/,hr,other,no_data_found,"home page of the FFZG language group, no direct link to the WordNet files"
+hr,320,https://multisimlex.com/,hr,other,dead_link,
+hr,324,https://aclanthology.org/L16-1513.pdf,hr,other,no_data_found,paper only
+hr,325,https://arxiv.org/abs/2212.07172,hr,other,no_data_found,arXiv paper with no link to the annotations
+hr,329,https://www.clarin.si/repository/xmlui/handle/11356/1330,hr,clarin.si,not_a_dataset,
+hr,333,https://arxiv.org/html/2507.14314,hr,other,no_data_found,"the paper gives takelab.fer.hr/data/clic, which returned 404 on 23 December 2026"

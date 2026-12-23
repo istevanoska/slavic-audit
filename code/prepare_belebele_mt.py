@@ -13,7 +13,7 @@ for cfg, code in langs.items():
     for m in mt:
         h = human[key_of_idx[m["idx"]]]
         assert int(h["correct_answer_num"]) - 1 == m["answer"]
-        out.append({"lang": code, "source": "belebele_mt", "passage": h["flores_passage"],
+        out.append({"lang": code, "source": "belebele_mt", "id": f"{h['link']}#{h['question_number']}", "passage": h["flores_passage"],
                     "question": m["question"], "choices": m["choices"], "answer": m["answer"]})
 
 with open("data/benchmarks/belebele_mt.jsonl", "w", encoding="utf-8") as f:
