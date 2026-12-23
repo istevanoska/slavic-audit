@@ -8,7 +8,7 @@
 | Mistral 7B Instruct v0.3 | 7B | Apache 2.0 | not stated | ~14 GB | mistralai/Mistral-7B-Instruct-v0.3 |
 | EuroLLM 9B Instruct | 9.2B | Apache 2.0 (gated, accept conditions) | partly: bg, hr, sl yes; mk, sr no | ~18 GB | utter-project/EuroLLM-9B-Instruct |
 | Qwen3 8B | 8B | Apache 2.0 | yes, 119 langs (mk, bs listed; check rest) | ~16 GB | Qwen/Qwen3-8B |
-| Ministral 3 8B Instruct | 8B | Apache 2.0 (check card) | hr, sr yes; bg, mk, sl not listed | ~16 GB | (search "Ministral-3-8B" on Hub) |
+| Ministral 3 8B Instruct | 8B | Apache 2.0 | no (11 languages listed, no South Slavic) | ~16 GB | mistralai/Ministral-3-8B-Instruct-2512-BF16 |
 | YugoGPT | 7.2B | Apache 2.0 | bs, hr, sr (base model) | ~15 GB | gordicaleksa/YugoGPT |
 | domestic-yak 8B Instruct | 8B | Llama 3.1 license | mk (from Llama 3.1 8B) | ~16 GB | LVSTCK/domestic-yak-8B-instruct |
 | MKLLM 7B Instruct | 7B | CC-BY-NC-SA 4.0 (non-commercial) | mk, en (from Mistral 7B) | ~14 GB | trajkovnikola/MKLLM-7B-Instruct |
