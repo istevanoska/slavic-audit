@@ -40,3 +40,6 @@ Checks: 1,172 items per language, 0 empty translations, no Cyrillic in hr and sl
 ## Update, 23 December 2026: ARC questions with several sentences
 
 NLLB-200 often translated only one sentence of a question. 610 of the 1,172 ARC questions have more than one sentence, and in about 300 to 370 per language the part that asks the question was lost. `code/mt_fix_sentences.py` translates these questions again, sentence by sentence. It needs a GPU and is the first step of `gpu/run_h4.sh`. Do not use the current `arc_mt.jsonl` for results before that.
+
+
+Done on 23 December 2026 (Colab T4): `code/mt_fix_sentences.py` re-translated the 610 questions in each language. `arc_mt.jsonl` now holds the fixed version and can be used. 4 of 5,860 translations still lack a question mark that the English has. No Belebele question has more than one sentence, so the Belebele translations and the T-51 check did not change.
