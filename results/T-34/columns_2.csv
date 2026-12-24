@@ -1,0 +1,111 @@
+repo_id,subset,language,column,taken,reason,right
+skupina-7/nlp-paraphrases-20k-pruned,,sl,id,no,metadata name,yes
+skupina-7/nlp-paraphrases-20k-pruned,,sl,en,no,other language in the name,yes
+skupina-7/nlp-paraphrases-20k-pruned,,sl,sl,yes,,yes
+skupina-7/nlp-paraphrases-20k-pruned,,sl,en2sl,yes,,yes
+zachelramadhanadhitya/webfaq-v2,hbs,sh,id,no,metadata name,yes
+zachelramadhanadhitya/webfaq-v2,hbs,sh,origin,no,not sentences,yes
+zachelramadhanadhitya/webfaq-v2,hbs,sh,url,no,metadata name,yes
+zachelramadhanadhitya/webfaq-v2,hbs,sh,question,yes,,yes
+zachelramadhanadhitya/webfaq-v2,hbs,sh,answer,yes,,yes
+Monarch700/wikipedia,20231101.hr,hr,id,no,metadata name,yes
+Monarch700/wikipedia,20231101.hr,hr,url,no,metadata name,yes
+Monarch700/wikipedia,20231101.hr,hr,title,no,not sentences,yes
+Monarch700/wikipedia,20231101.hr,hr,text,yes,,yes
+izhx/xtreme-r-udpos,bg,bg,tokens,yes,,yes
+heavenwyt/churro-dataset,,sl,cleaned_transcription,no,marked as another language,yes
+heavenwyt/churro-dataset,,sl,dataset_id,no,metadata name,yes
+heavenwyt/churro-dataset,,sl,document_type,no,marked as another language,yes
+heavenwyt/churro-dataset,,sl,example_id,no,metadata name,yes
+heavenwyt/churro-dataset,,sl,languages,no,marked as another language,yes
+heavenwyt/churro-dataset,,sl,main_language,no,marked as another language,yes
+heavenwyt/churro-dataset,,sl,main_script,no,marked as another language,yes
+heavenwyt/churro-dataset,,sl,original_transcription,no,marked as another language,yes
+heavenwyt/churro-dataset,,sl,scripts,no,marked as another language,yes
+schneiderkamplab/dfm14-mk-denoising-r1,,mk,id,no,metadata name,yes
+schneiderkamplab/dfm14-mk-denoising-r1,,mk,language,no,not sentences,yes
+schneiderkamplab/dfm14-mk-denoising-r1,,mk,task,no,not sentences,yes
+schneiderkamplab/dfm14-mk-denoising-r1,,mk,messages_json,yes,,yes
+schneiderkamplab/dfm14-mk-denoising-r1,,mk,tools_json,no,not sentences,yes
+schneiderkamplab/dfm14-mk-denoising-r1,,mk,provenance_json,no,metadata name,yes
+schneiderkamplab/dfm14-mk-denoising-r1,,mk,audit_json,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-opus-bg-bs,,bg,id,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-opus-bg-bs,,bg,language,no,not sentences,yes
+schneiderkamplab/dfm13-wave4-opus-bg-bs,,bg,task,no,not sentences,yes
+schneiderkamplab/dfm13-wave4-opus-bg-bs,,bg,pair,no,not sentences,yes
+schneiderkamplab/dfm13-wave4-opus-bg-bs,,bg,messages.role,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-opus-bg-bs,,bg,messages.content,yes,,yes
+schneiderkamplab/dfm13-wave4-opus-bg-bs,,bg,provenance.corpus,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-opus-bg-bs,,bg,provenance.version,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-opus-bg-bs,,bg,provenance.url,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-opus-bg-bs,,bg,provenance.license,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-opus-bg-bs,,bg,provenance.attribution,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-opus-bg-bs,,bg,provenance.attribution_sha256,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-opus-bg-bs,,bg,audit.reason,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-opus-bg-bs,,bg,quality_status,no,not sentences,yes
+schneiderkamplab/dfm13-wave4-opus-bg-bs,,bg,source_pair_id,no,metadata name,yes
+vansh62/nllb-200-10M-sample,,bg,lang1,no,marked as another language,yes
+vansh62/nllb-200-10M-sample,,bg,text1,no,marked as another language,yes
+vansh62/nllb-200-10M-sample,,bg,lang2,no,marked as another language,yes
+vansh62/nllb-200-10M-sample,,bg,text2,no,marked as another language,yes
+5roop/juzne_vesti,,sr,split,no,not sentences,yes
+5roop/juzne_vesti,,sr,transcript,yes,,yes
+5roop/juzne_vesti,,sr,norm_transcript,yes,,yes
+5roop/juzne_vesti,,sr,guest_name,no,not sentences,yes
+5roop/juzne_vesti,,sr,host,no,not sentences,yes
+5roop/juzne_vesti,,sr,speaker_breakdown,no,not sentences,yes
+5roop/juzne_vesti,,sr,guest_description,yes,,yes
+FBK-MT/mosel,sl,sl,id,no,metadata name,yes
+FBK-MT/mosel,sl,sl,language,no,not sentences,yes
+FBK-MT/mosel,sl,sl,text,yes,,yes
+FBK-MT/mosel,sl,sl,lid,no,not sentences,yes
+FBK-MT/mosel,sl,sl,hall_repeated_ngrams,no,not sentences,yes
+FBK-MT/mosel,sl,sl,hall_long_word,no,not sentences,yes
+FBK-MT/mosel,sl,sl,hall_frequent_single_word,no,not sentences,yes
+FBK-MT/mosel,sl,sl,translation_en,no,other language in the name,yes
+FBK-MT/mosel,sl,sl,text_version_changed,no,not sentences,yes
+renatoschust/agentmujo-human-eval-v2,,bs,text,no,not sentences,yes
+schneiderkamplab/dfm13-wave4-opus-bg-lb,,bg,id,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-opus-bg-lb,,bg,language,no,not sentences,yes
+schneiderkamplab/dfm13-wave4-opus-bg-lb,,bg,task,no,not sentences,yes
+schneiderkamplab/dfm13-wave4-opus-bg-lb,,bg,pair,no,not sentences,yes
+schneiderkamplab/dfm13-wave4-opus-bg-lb,,bg,messages.role,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-opus-bg-lb,,bg,messages.content,yes,,yes
+schneiderkamplab/dfm13-wave4-opus-bg-lb,,bg,provenance.method,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-opus-bg-lb,,bg,provenance.english_anchor,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-opus-bg-lb,,bg,provenance.legs.corpus,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-opus-bg-lb,,bg,provenance.legs.version,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-opus-bg-lb,,bg,provenance.legs.url,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-opus-bg-lb,,bg,provenance.legs.license,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-opus-bg-lb,,bg,provenance.legs.attribution,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-opus-bg-lb,,bg,provenance.legs.attribution_sha256,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-opus-bg-lb,,bg,audit.reason,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-opus-bg-lb,,bg,quality_status,no,not sentences,yes
+schneiderkamplab/dfm13-wave4-opus-bg-lb,,bg,source_pair_id,no,metadata name,yes
+FrancophonIA/EU_press_Corner_2000-2020_v.0.9,,sl,Next steps,yes,,no
+FrancophonIA/EU_press_Corner_2000-2020_v.0.9,,sl,Ďalšie kroky,yes,,no
+FrancophonIA/EU_press_Corner_2000-2020_v.0.9,,sl,"Bruselas, 20 de septiembre de 2000",no,other language in the name,yes
+FrancophonIA/EU_press_Corner_2000-2020_v.0.9,,sl,"Bruxelles, 20 settembre 2000",yes,,no
+FrancophonIA/EU_press_Corner_2000-2020_v.0.9,,sl,"Bruxelles, 6 settembre 2004",yes,,no
+FrancophonIA/EU_press_Corner_2000-2020_v.0.9,,sl,"Bruselj, 6 septembra 2004",yes,,yes
+FrancophonIA/EU_press_Corner_2000-2020_v.0.9,,sl,"Bruksela, dnia 18 lipca 2006 r.",yes,,no
+FrancophonIA/EU_press_Corner_2000-2020_v.0.9,,sl,"Bruxelles, 18 iulie 2006",yes,,no
+justicedao/ipfs_northmacedonia_laws_ir,graph_nodes,mk,entry_cid,no,not sentences,yes
+justicedao/ipfs_northmacedonia_laws_ir,graph_nodes,mk,label,no,metadata name,yes
+justicedao/ipfs_northmacedonia_laws_ir,graph_nodes,mk,node_cid,no,not sentences,yes
+justicedao/ipfs_northmacedonia_laws_ir,graph_nodes,mk,node_type,no,not sentences,yes
+justicedao/ipfs_northmacedonia_laws_ir,graph_nodes,mk,schema_version,no,not sentences,yes
+admiragic/bs-agent-terminal-v01,,bs,difficulty,no,not sentences,yes
+admiragic/bs-agent-terminal-v01,,bs,id,no,metadata name,yes
+admiragic/bs-agent-terminal-v01,,bs,language,no,not sentences,yes
+admiragic/bs-agent-terminal-v01,,bs,messages.content,yes,,yes
+admiragic/bs-agent-terminal-v01,,bs,messages.role,no,metadata name,yes
+admiragic/bs-agent-terminal-v01,,bs,messages.tool_calls.arguments.path,no,metadata name,yes
+admiragic/bs-agent-terminal-v01,,bs,messages.tool_calls.name,no,not sentences,yes
+admiragic/bs-agent-terminal-v01,,bs,metadata.author,no,metadata name,yes
+admiragic/bs-agent-terminal-v01,,bs,metadata.quality_tier,no,metadata name,yes
+admiragic/bs-agent-terminal-v01,,bs,metadata.source,no,metadata name,yes
+admiragic/bs-agent-terminal-v01,,bs,metadata.verification_status,no,metadata name,yes
+admiragic/bs-agent-terminal-v01,,bs,task,no,not sentences,yes
+admiragic/bs-agent-terminal-v01,,bs,version,no,not sentences,yes
+admiragic/bs-agent-terminal-v01,,bs,messages.tool_calls.arguments.service,no,not sentences,yes

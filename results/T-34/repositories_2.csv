@@ -1,0 +1,19 @@
+repo_id,revision,subset,language,rows,cause
+skupina-7/nlp-paraphrases-20k-pruned,957ab7208bd96f7ec299a63edf7065c202c8d1d6,,sl,20,
+zachelramadhanadhitya/webfaq-v2,6a8368f371326e9b9f06eaee3ca692cbca01b372,hbs,sh,20,
+Monarch700/wikipedia,d6707079d8cfca638182c219db9763b979d60b70,20231101.hr,hr,20,
+izhx/xtreme-r-udpos,d0863a53a290c35d469310234e97461ea025287a,bg,bg,20,
+te-sla/TESLA-Rel-SR,330ba1774cfb1ce3059666f28922d8c987d51274,,sr,0,ValueError: no complete row found in a large file
+cjvt/sloTS,5c39d8dbca5080c56b8ea9c6e946eea6cdbf6142,,sl,0,"ValueError: no readable files: {'no extension': 1, '.md': 1, '.py': 1}"
+heavenwyt/churro-dataset,2d206a6aabac7766a39eaa3c2093487c5dfa9a88,,sl,20,
+schneiderkamplab/dfm14-mk-denoising-r1,606c57fb1f77da751458aa84a2dd1c130c155796,,mk,20,
+schneiderkamplab/dfm13-wave4-opus-bg-bs,c2bcf0650623519aff44ec9f4486e547694d6d4d,,bg,20,
+vansh62/nllb-200-10M-sample,9a3b68feb0f204425de8b15669314c4ce973a365,,bg,20,
+5roop/juzne_vesti,c988ad0ff9bf8da8489c675e94d2aa156185923b,,sr,20,
+FBK-MT/mosel,40d224f5d6d61246ab80c369c21405c24952bbf1,sl,sl,20,
+renatoschust/agentmujo-human-eval-v2,1fe6bacf246ed8aee666532d46d5fa96dda7d587,,bs,3,
+FrancophonIA/MEmoLon,66eef8a8923212466b66ba7030467cf6253fa76c,,bg,0,datasets.exceptions.DataFilesNotFoundError: No (supported) data files found in FrancophonIA/MEmoLon
+schneiderkamplab/dfm13-wave4-opus-bg-lb,49d33f69abc0fdd801982eafde098d941195e068,,bg,18,
+FrancophonIA/EU_press_Corner_2000-2020_v.0.9,00c8b99c8861da41cde2b5833cbf157778692b12,,sl,20,
+justicedao/ipfs_northmacedonia_laws_ir,abc5d5862a38acd67a37705987d07cd211a369cc,graph_nodes,mk,20,
+admiragic/bs-agent-terminal-v01,4faa31f0b84aca094a4e2f5f012286c192a0fd78,,bs,20,

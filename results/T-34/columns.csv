@@ -1,0 +1,499 @@
+repo_id,subset,language,column,taken,reason,right
+petkopetkov/gsm8k-bg,,bg,question,yes,,yes
+petkopetkov/gsm8k-bg,,bg,answer,yes,,yes
+joelniklaus/EU_Wikipedias,,hr,id,no,metadata name,yes
+joelniklaus/EU_Wikipedias,,hr,url,no,metadata name,yes
+joelniklaus/EU_Wikipedias,,hr,title,no,not sentences,yes
+joelniklaus/EU_Wikipedias,,hr,text,yes,,yes
+openeurollm/propella-annotations,nemotron-post-training-v2,sr,id,no,metadata name,yes
+openeurollm/propella-annotations,nemotron-post-training-v2,sr,content_integrity,no,not sentences,yes
+openeurollm/propella-annotations,nemotron-post-training-v2,sr,content_ratio,no,not sentences,yes
+openeurollm/propella-annotations,nemotron-post-training-v2,sr,content_length,no,not sentences,yes
+openeurollm/propella-annotations,nemotron-post-training-v2,sr,one_sentence_description,yes,,no
+openeurollm/propella-annotations,nemotron-post-training-v2,sr,content_type,yes,,no
+openeurollm/propella-annotations,nemotron-post-training-v2,sr,business_sector,no,not sentences,yes
+openeurollm/propella-annotations,nemotron-post-training-v2,sr,technical_content,no,not sentences,yes
+openeurollm/propella-annotations,nemotron-post-training-v2,sr,information_density,no,not sentences,yes
+openeurollm/propella-annotations,nemotron-post-training-v2,sr,content_quality,no,not sentences,yes
+openeurollm/propella-annotations,nemotron-post-training-v2,sr,audience_level,no,not sentences,yes
+openeurollm/propella-annotations,nemotron-post-training-v2,sr,commercial_bias,no,not sentences,yes
+openeurollm/propella-annotations,nemotron-post-training-v2,sr,time_sensitivity,no,not sentences,yes
+openeurollm/propella-annotations,nemotron-post-training-v2,sr,content_safety,no,not sentences,yes
+openeurollm/propella-annotations,nemotron-post-training-v2,sr,educational_value,no,not sentences,yes
+openeurollm/propella-annotations,nemotron-post-training-v2,sr,reasoning_indicators,no,not sentences,yes
+openeurollm/propella-annotations,nemotron-post-training-v2,sr,pii_presence,no,not sentences,yes
+openeurollm/propella-annotations,nemotron-post-training-v2,sr,regional_relevance,no,not sentences,yes
+openeurollm/propella-annotations,nemotron-post-training-v2,sr,country_relevance,no,not sentences,yes
+mteb/FloresBitextMining,,mk,ban_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,asm_Beng,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,kam_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,hun_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,slv_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,tpi_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,fuv_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,mlt_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,min_Arab,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,oci_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,heb_Hebr,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,mar_Deva,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,yue_Hant,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,srd_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,war_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,ajp_Arab,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,mri_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,ukr_Cyrl,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,vie_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,kmr_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,ces_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,guj_Gujr,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,dzo_Tibt,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,bel_Cyrl,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,nus_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,swh_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,bod_Tibt,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,ssw_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,kab_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,kon_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,uig_Arab,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,kas_Arab,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,tuk_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,bho_Deva,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,bam_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,tat_Cyrl,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,taq_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,eus_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,gle_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,luo_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,bug_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,lmo_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,eng_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,hye_Armn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,san_Deva,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,srp_Cyrl,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,ceb_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,nso_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,ary_Arab,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,ilo_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,lim_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,isl_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,ltg_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,lin_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,pol_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,run_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,tam_Taml,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,afr_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,snd_Arab,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,tzm_Tfng,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,ars_Arab,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,lit_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,arb_Arab,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,vec_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,shn_Mymr,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,bos_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,tha_Thai,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,jpn_Jpan,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,tum_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,kmb_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,hau_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,ace_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,hat_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,aeb_Arab,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,pap_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,ast_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,ibo_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,fur_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,ckb_Arab,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,acm_Arab,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,npi_Deva,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,tsn_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,bjn_Arab,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,jav_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,khm_Khmr,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,lug_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,tgl_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,szl_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,smo_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,nld_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,grn_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,sin_Sinh,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,bak_Cyrl,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,tgk_Cyrl,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,tur_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,twi_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,tso_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,kan_Knda,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,kir_Cyrl,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,pan_Guru,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,ayr_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,mni_Beng,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,cym_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,nob_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,mya_Mymr,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,arz_Arab,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,dik_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,xho_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,ace_Arab,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,kaz_Cyrl,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,kat_Geor,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,scn_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,fon_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,kac_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,mos_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,ron_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,zho_Hant,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,umb_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,ewe_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,hne_Deva,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,por_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,kor_Hang,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,mag_Deva,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,acq_Arab,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,bul_Cyrl,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,nya_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,sot_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,uzn_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,fin_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,zul_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,bem_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,epo_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,azj_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,sna_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,wol_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,ydd_Hebr,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,slk_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,ell_Grek,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,cjk_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,est_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,gaz_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,ben_Beng,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,gla_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,fao_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,mkd_Cyrl,yes,,yes
+mteb/FloresBitextMining,,mk,quy_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,hin_Deva,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,ltz_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,pag_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,rus_Cyrl,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,kea_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,aka_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,kik_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,fij_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,lua_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,ind_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,mal_Mlym,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,khk_Cyrl,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,som_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,sag_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,kas_Deva,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,apc_Arab,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,sun_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,amh_Ethi,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,taq_Tfng,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,tir_Ethi,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,min_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,crh_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,plt_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,azb_Arab,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,deu_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,urd_Arab,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,ita_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,nno_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,yor_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,zsm_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,pbt_Arab,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,ory_Orya,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,knc_Arab,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,spa_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,zho_Hans,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,lvs_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,lij_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,prs_Arab,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,dyu_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,sat_Olck,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,glg_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,pes_Arab,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,fra_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,tel_Telu,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,knc_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,kin_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,cat_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,lao_Laoo,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,lus_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,als_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,hrv_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,mai_Deva,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,swe_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,awa_Deva,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,kbp_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,bjn_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,arb_Latn,no,other language in the name,yes
+mteb/FloresBitextMining,,mk,dan_Latn,no,other language in the name,yes
+LumiOpen/opengpt-x_mmlux,high_school_biology_SL,sl,question,yes,,yes
+LumiOpen/opengpt-x_mmlux,high_school_biology_SL,sl,choices,yes,,yes
+LumiOpen/opengpt-x_mmlux,high_school_biology_SL,sl,id,no,metadata name,yes
+dglover1/mapa-eur-lex,,bg,language,no,not sentences,yes
+dglover1/mapa-eur-lex,,bg,type,no,not sentences,yes
+dglover1/mapa-eur-lex,,bg,file_name,no,metadata name,yes
+dglover1/mapa-eur-lex,,bg,sentence,yes,,yes
+dglover1/mapa-eur-lex,,bg,tokens,yes,,yes
+dglover1/mapa-eur-lex,,bg,coarse_grained,no,not sentences,yes
+dglover1/mapa-eur-lex,,bg,fine_grained,no,not sentences,yes
+dinhanhx/crossmodal-3600,,hr,image/key,no,not sentences,yes
+dinhanhx/crossmodal-3600,,hr,image/locale,no,not sentences,yes
+dinhanhx/crossmodal-3600,,hr,ar.caption,yes,,no
+dinhanhx/crossmodal-3600,,hr,ar.caption/tokenized,yes,,no
+dinhanhx/crossmodal-3600,,hr,ar.caption/tokenized/lowercase,yes,,no
+dinhanhx/crossmodal-3600,,hr,bn.caption,yes,,no
+dinhanhx/crossmodal-3600,,hr,bn.caption/tokenized,yes,,no
+dinhanhx/crossmodal-3600,,hr,bn.caption/tokenized/lowercase,yes,,no
+dinhanhx/crossmodal-3600,,hr,cs.caption,yes,,no
+dinhanhx/crossmodal-3600,,hr,cs.caption/tokenized,yes,,no
+dinhanhx/crossmodal-3600,,hr,cs.caption/tokenized/lowercase,yes,,no
+dinhanhx/crossmodal-3600,,hr,da.caption,yes,,no
+dinhanhx/crossmodal-3600,,hr,da.caption/tokenized,yes,,no
+dinhanhx/crossmodal-3600,,hr,da.caption/tokenized/lowercase,yes,,no
+dinhanhx/crossmodal-3600,,hr,de.caption,yes,,no
+dinhanhx/crossmodal-3600,,hr,de.caption/tokenized,yes,,no
+dinhanhx/crossmodal-3600,,hr,de.caption/tokenized/lowercase,yes,,no
+dinhanhx/crossmodal-3600,,hr,el.caption,yes,,no
+dinhanhx/crossmodal-3600,,hr,el.caption/tokenized,yes,,no
+dinhanhx/crossmodal-3600,,hr,el.caption/tokenized/lowercase,yes,,no
+dinhanhx/crossmodal-3600,,hr,en.caption,yes,,no
+dinhanhx/crossmodal-3600,,hr,en.caption/tokenized,yes,,no
+dinhanhx/crossmodal-3600,,hr,en.caption/tokenized/lowercase,yes,,no
+dinhanhx/crossmodal-3600,,hr,es.caption,yes,,no
+dinhanhx/crossmodal-3600,,hr,es.caption/tokenized,yes,,no
+dinhanhx/crossmodal-3600,,hr,es.caption/tokenized/lowercase,yes,,no
+dinhanhx/crossmodal-3600,,hr,fa.caption,yes,,no
+dinhanhx/crossmodal-3600,,hr,fa.caption/tokenized,yes,,no
+dinhanhx/crossmodal-3600,,hr,fa.caption/tokenized/lowercase,yes,,no
+dinhanhx/crossmodal-3600,,hr,fi.caption,yes,,no
+dinhanhx/crossmodal-3600,,hr,fi.caption/tokenized,yes,,no
+dinhanhx/crossmodal-3600,,hr,fi.caption/tokenized/lowercase,yes,,no
+dinhanhx/crossmodal-3600,,hr,fil.caption,yes,,no
+dinhanhx/crossmodal-3600,,hr,fil.caption/tokenized,yes,,no
+dinhanhx/crossmodal-3600,,hr,fil.caption/tokenized/lowercase,yes,,no
+dinhanhx/crossmodal-3600,,hr,fr.caption,yes,,no
+dinhanhx/crossmodal-3600,,hr,fr.caption/tokenized,yes,,no
+dinhanhx/crossmodal-3600,,hr,fr.caption/tokenized/lowercase,yes,,no
+dinhanhx/crossmodal-3600,,hr,hi.caption,yes,,no
+dinhanhx/crossmodal-3600,,hr,hi.caption/tokenized,yes,,no
+dinhanhx/crossmodal-3600,,hr,hi.caption/tokenized/lowercase,yes,,no
+dinhanhx/crossmodal-3600,,hr,hr.caption,yes,,yes
+dinhanhx/crossmodal-3600,,hr,hr.caption/tokenized,yes,,yes
+dinhanhx/crossmodal-3600,,hr,hr.caption/tokenized/lowercase,yes,,yes
+dinhanhx/crossmodal-3600,,hr,hu.caption,yes,,no
+dinhanhx/crossmodal-3600,,hr,hu.caption/tokenized,yes,,no
+dinhanhx/crossmodal-3600,,hr,hu.caption/tokenized/lowercase,yes,,no
+dinhanhx/crossmodal-3600,,hr,id.caption,no,metadata name,yes
+dinhanhx/crossmodal-3600,,hr,id.caption/tokenized,no,metadata name,yes
+dinhanhx/crossmodal-3600,,hr,id.caption/tokenized/lowercase,no,metadata name,yes
+dinhanhx/crossmodal-3600,,hr,it.caption,yes,,no
+dinhanhx/crossmodal-3600,,hr,it.caption/tokenized,yes,,no
+dinhanhx/crossmodal-3600,,hr,it.caption/tokenized/lowercase,yes,,no
+dinhanhx/crossmodal-3600,,hr,he.caption,yes,,no
+dinhanhx/crossmodal-3600,,hr,he.caption/tokenized,yes,,no
+dinhanhx/crossmodal-3600,,hr,he.caption/tokenized/lowercase,yes,,no
+dinhanhx/crossmodal-3600,,hr,ja.caption,yes,,no
+dinhanhx/crossmodal-3600,,hr,ja.caption/tokenized,yes,,no
+dinhanhx/crossmodal-3600,,hr,ja.caption/tokenized/lowercase,yes,,no
+dinhanhx/crossmodal-3600,,hr,ko.caption,yes,,no
+dinhanhx/crossmodal-3600,,hr,ko.caption/tokenized,yes,,no
+dinhanhx/crossmodal-3600,,hr,ko.caption/tokenized/lowercase,yes,,no
+dinhanhx/crossmodal-3600,,hr,mi.caption,yes,,no
+dinhanhx/crossmodal-3600,,hr,mi.caption/tokenized,yes,,no
+dinhanhx/crossmodal-3600,,hr,mi.caption/tokenized/lowercase,yes,,no
+dinhanhx/crossmodal-3600,,hr,nl.caption,yes,,no
+dinhanhx/crossmodal-3600,,hr,nl.caption/tokenized,yes,,no
+dinhanhx/crossmodal-3600,,hr,nl.caption/tokenized/lowercase,yes,,no
+dinhanhx/crossmodal-3600,,hr,no.caption,yes,,no
+dinhanhx/crossmodal-3600,,hr,no.caption/tokenized,yes,,no
+dinhanhx/crossmodal-3600,,hr,no.caption/tokenized/lowercase,yes,,no
+dinhanhx/crossmodal-3600,,hr,pl.caption,yes,,no
+dinhanhx/crossmodal-3600,,hr,pl.caption/tokenized,yes,,no
+dinhanhx/crossmodal-3600,,hr,pl.caption/tokenized/lowercase,yes,,no
+dinhanhx/crossmodal-3600,,hr,pt.caption,yes,,no
+dinhanhx/crossmodal-3600,,hr,pt.caption/tokenized,yes,,no
+dinhanhx/crossmodal-3600,,hr,pt.caption/tokenized/lowercase,yes,,no
+dinhanhx/crossmodal-3600,,hr,quz.caption,yes,,no
+dinhanhx/crossmodal-3600,,hr,quz.caption/tokenized,yes,,no
+dinhanhx/crossmodal-3600,,hr,quz.caption/tokenized/lowercase,yes,,no
+dinhanhx/crossmodal-3600,,hr,ro.caption,yes,,no
+dinhanhx/crossmodal-3600,,hr,ro.caption/tokenized,yes,,no
+dinhanhx/crossmodal-3600,,hr,ro.caption/tokenized/lowercase,yes,,no
+dinhanhx/crossmodal-3600,,hr,ru.caption,yes,,no
+dinhanhx/crossmodal-3600,,hr,ru.caption/tokenized,yes,,no
+dinhanhx/crossmodal-3600,,hr,ru.caption/tokenized/lowercase,yes,,no
+dinhanhx/crossmodal-3600,,hr,sv.caption,yes,,no
+dinhanhx/crossmodal-3600,,hr,sv.caption/tokenized,yes,,no
+dinhanhx/crossmodal-3600,,hr,sv.caption/tokenized/lowercase,yes,,no
+dinhanhx/crossmodal-3600,,hr,sw.caption,yes,,no
+dinhanhx/crossmodal-3600,,hr,sw.caption/tokenized,yes,,no
+dinhanhx/crossmodal-3600,,hr,sw.caption/tokenized/lowercase,yes,,no
+dinhanhx/crossmodal-3600,,hr,te.caption,yes,,no
+dinhanhx/crossmodal-3600,,hr,te.caption/tokenized,yes,,no
+dinhanhx/crossmodal-3600,,hr,te.caption/tokenized/lowercase,yes,,no
+dinhanhx/crossmodal-3600,,hr,th.caption,yes,,no
+dinhanhx/crossmodal-3600,,hr,th.caption/tokenized,yes,,no
+dinhanhx/crossmodal-3600,,hr,th.caption/tokenized/lowercase,yes,,no
+dinhanhx/crossmodal-3600,,hr,tr.caption,yes,,no
+dinhanhx/crossmodal-3600,,hr,tr.caption/tokenized,yes,,no
+dinhanhx/crossmodal-3600,,hr,tr.caption/tokenized/lowercase,yes,,no
+dinhanhx/crossmodal-3600,,hr,uk.caption,yes,,no
+dinhanhx/crossmodal-3600,,hr,uk.caption/tokenized,yes,,no
+dinhanhx/crossmodal-3600,,hr,uk.caption/tokenized/lowercase,yes,,no
+dinhanhx/crossmodal-3600,,hr,vi.caption,yes,,no
+dinhanhx/crossmodal-3600,,hr,vi.caption/tokenized,yes,,no
+dinhanhx/crossmodal-3600,,hr,vi.caption/tokenized/lowercase,yes,,no
+dinhanhx/crossmodal-3600,,hr,zh.caption,yes,,no
+dinhanhx/crossmodal-3600,,hr,zh.caption/tokenized,yes,,no
+dinhanhx/crossmodal-3600,,hr,zh.caption/tokenized/lowercase,yes,,no
+huawei-noah/entity_cs,,mk,en_sentence,no,other language in the name,yes
+huawei-noah/entity_cs,,mk,cs_sentence,no,other language in the name,yes
+huawei-noah/entity_cs,,mk,language,no,marked as another language,yes
+cyanic-selkie/wikianc,sr,sr,uuid,no,metadata name,yes
+cyanic-selkie/wikianc,sr,sr,article_title,no,not sentences,yes
+cyanic-selkie/wikianc,sr,sr,paragraph_text,yes,,yes
+cyanic-selkie/wikianc,sr,sr,paragraph_anchors.title,no,not sentences,yes
+cyanic-selkie/wikianc,sr,sr,section_heading,no,not sentences,yes
+croguana/hr-curated-text,finepdfs,hr,id,no,metadata name,yes
+croguana/hr-curated-text,finepdfs,hr,text,yes,,yes
+croguana/hr-curated-text,finepdfs,hr,source,no,not sentences,yes
+croguana/hr-curated-text,finepdfs,hr,license,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-opus-da-sr,,sr,id,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-opus-da-sr,,sr,language,no,not sentences,yes
+schneiderkamplab/dfm13-wave4-opus-da-sr,,sr,task,no,not sentences,yes
+schneiderkamplab/dfm13-wave4-opus-da-sr,,sr,pair,no,not sentences,yes
+schneiderkamplab/dfm13-wave4-opus-da-sr,,sr,messages.role,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-opus-da-sr,,sr,messages.content,yes,,yes
+schneiderkamplab/dfm13-wave4-opus-da-sr,,sr,provenance.method,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-opus-da-sr,,sr,provenance.english_anchor,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-opus-da-sr,,sr,provenance.legs.corpus,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-opus-da-sr,,sr,provenance.legs.version,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-opus-da-sr,,sr,provenance.legs.url,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-opus-da-sr,,sr,provenance.legs.license,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-opus-da-sr,,sr,provenance.legs.attribution,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-opus-da-sr,,sr,provenance.legs.attribution_sha256,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-opus-da-sr,,sr,audit.reason,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-opus-da-sr,,sr,quality_status,no,not sentences,yes
+schneiderkamplab/dfm13-wave4-opus-da-sr,,sr,source_pair_id,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-opus-bs-nl,,bs,id,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-opus-bs-nl,,bs,language,no,not sentences,yes
+schneiderkamplab/dfm13-wave4-opus-bs-nl,,bs,task,no,not sentences,yes
+schneiderkamplab/dfm13-wave4-opus-bs-nl,,bs,pair,no,not sentences,yes
+schneiderkamplab/dfm13-wave4-opus-bs-nl,,bs,messages.role,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-opus-bs-nl,,bs,messages.content,yes,,yes
+schneiderkamplab/dfm13-wave4-opus-bs-nl,,bs,provenance.corpus,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-opus-bs-nl,,bs,provenance.version,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-opus-bs-nl,,bs,provenance.url,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-opus-bs-nl,,bs,provenance.license,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-opus-bs-nl,,bs,provenance.attribution,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-opus-bs-nl,,bs,provenance.attribution_sha256,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-opus-bs-nl,,bs,audit.reason,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-opus-bs-nl,,bs,quality_status,no,not sentences,yes
+schneiderkamplab/dfm13-wave4-opus-bs-nl,,bs,source_pair_id,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-opus-bs-nl,,bs,provenance.method,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-opus-bs-nl,,bs,provenance.english_anchor,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-opus-bs-nl,,bs,provenance.legs.corpus,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-opus-bs-nl,,bs,provenance.legs.version,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-opus-bs-nl,,bs,provenance.legs.url,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-opus-bs-nl,,bs,provenance.legs.license,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-opus-bs-nl,,bs,provenance.legs.attribution,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-opus-bs-nl,,bs,provenance.legs.attribution_sha256,no,metadata name,yes
+Books-of-Jeremiah/raw-OCR-serbian-cyrillic,,sr,text,yes,,yes
+Youseff1987/multilingual_translation_gen_binarized,,hr,topic,no,marked as another language,yes
+Youseff1987/multilingual_translation_gen_binarized,,hr,origin_language,no,marked as another language,yes
+Youseff1987/multilingual_translation_gen_binarized,,hr,target_language,no,marked as another language,yes
+Youseff1987/multilingual_translation_gen_binarized,,hr,system,no,marked as another language,yes
+Youseff1987/multilingual_translation_gen_binarized,,hr,input,no,marked as another language,yes
+Youseff1987/multilingual_translation_gen_binarized,,hr,chosen_model,no,marked as another language,yes
+Youseff1987/multilingual_translation_gen_binarized,,hr,rejected_model,no,marked as another language,yes
+Youseff1987/multilingual_translation_gen_binarized,,hr,chosen,no,marked as another language,yes
+Youseff1987/multilingual_translation_gen_binarized,,hr,rejected,no,marked as another language,yes
+BH-Language-AI/bs-decision-bh2-mixv3-v01,,bs,text,yes,,yes
+mteb/eurlex-multilingual,sl,sl,id,no,metadata name,yes
+mteb/eurlex-multilingual,sl,sl,text,yes,,yes
+ppground/SN-echoes,whisper_v2,bs,text,yes,,yes
+ppground/SN-echoes,whisper_v2,bs,game,no,not sentences,yes
+legesher/language-corpus,endorsements,sr,uid,no,not sentences,yes
+legesher/language-corpus,endorsements,sr,option_uid,no,not sentences,yes
+legesher/language-corpus,endorsements,sr,contributor_id,no,metadata name,yes
+legesher/language-corpus,endorsements,sr,method,no,not sentences,yes
+legesher/language-corpus,endorsements,sr,rung_at_endorsement,no,not sentences,yes
+legesher/language-corpus,endorsements,sr,created_at,no,not sentences,yes
+rasgaard/fleurs_test,bg_bg,bg,id,no,metadata name,yes
+rasgaard/fleurs_test,bg_bg,bg,language,no,not sentences,yes
+rasgaard/fleurs_test,bg_bg,bg,transcription,yes,,yes
+rasgaard/fleurs_test,bg_bg,bg,raw_transcription,yes,,yes
+pauhu/acquis-cultural-heritage,,sl,ref,no,not sentences,yes
+pauhu/acquis-cultural-heritage,,sl,product_id,no,metadata name,yes
+FrancophonIA/Deltacorpus_1.1,mkd,mk,text,no,not sentences,yes
+jerteh/SrpKor4Tagging,,sr,token,yes,,yes
+jerteh/SrpKor4Tagging,,sr,ud,yes,,no
+jerteh/SrpKor4Tagging,,sr,pos,yes,,no
+jerteh/SrpKor4Tagging,,sr,lemma,yes,,yes
+knightcy/wikipedia,20231101.sr,sr,id,no,metadata name,yes
+knightcy/wikipedia,20231101.sr,sr,url,no,metadata name,yes
+knightcy/wikipedia,20231101.sr,sr,title,no,not sentences,yes
+knightcy/wikipedia,20231101.sr,sr,text,yes,,yes
+schneiderkamplab/dfm13-wave4-opus-hr-nn,,hr,id,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-opus-hr-nn,,hr,language,no,not sentences,yes
+schneiderkamplab/dfm13-wave4-opus-hr-nn,,hr,task,no,not sentences,yes
+schneiderkamplab/dfm13-wave4-opus-hr-nn,,hr,pair,no,not sentences,yes
+schneiderkamplab/dfm13-wave4-opus-hr-nn,,hr,messages.role,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-opus-hr-nn,,hr,messages.content,yes,,yes
+schneiderkamplab/dfm13-wave4-opus-hr-nn,,hr,provenance.corpus,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-opus-hr-nn,,hr,provenance.version,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-opus-hr-nn,,hr,provenance.url,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-opus-hr-nn,,hr,provenance.license,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-opus-hr-nn,,hr,provenance.attribution,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-opus-hr-nn,,hr,provenance.attribution_sha256,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-opus-hr-nn,,hr,audit.reason,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-opus-hr-nn,,hr,quality_status,no,not sentences,yes
+schneiderkamplab/dfm13-wave4-opus-hr-nn,,hr,source_pair_id,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-opus-hr-nn,,hr,provenance.method,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-opus-hr-nn,,hr,provenance.english_anchor,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-opus-hr-nn,,hr,provenance.legs.corpus,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-opus-hr-nn,,hr,provenance.legs.version,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-opus-hr-nn,,hr,provenance.legs.url,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-opus-hr-nn,,hr,provenance.legs.license,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-opus-hr-nn,,hr,provenance.legs.attribution,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-opus-hr-nn,,hr,provenance.legs.attribution_sha256,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-wikipedia-sl-paragraph-reordering,,sl,id,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-wikipedia-sl-paragraph-reordering,,sl,language,no,not sentences,yes
+schneiderkamplab/dfm13-wave4-wikipedia-sl-paragraph-reordering,,sl,task,no,not sentences,yes
+schneiderkamplab/dfm13-wave4-wikipedia-sl-paragraph-reordering,,sl,messages.role,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-wikipedia-sl-paragraph-reordering,,sl,messages.content,yes,,yes
+schneiderkamplab/dfm13-wave4-wikipedia-sl-paragraph-reordering,,sl,provenance.repo,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-wikipedia-sl-paragraph-reordering,,sl,provenance.revision,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-wikipedia-sl-paragraph-reordering,,sl,provenance.config,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-wikipedia-sl-paragraph-reordering,,sl,provenance.file,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-wikipedia-sl-paragraph-reordering,,sl,provenance.id,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-wikipedia-sl-paragraph-reordering,,sl,provenance.url,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-wikipedia-sl-paragraph-reordering,,sl,provenance.title,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-wikipedia-sl-paragraph-reordering,,sl,provenance.paragraph_structure,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-wikipedia-sl-paragraph-reordering,,sl,provenance.license,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-wikipedia-sl-paragraph-reordering,,sl,provenance.license_card_sha256,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-wikipedia-sl-paragraph-reordering,,sl,audit_context.original,no,metadata name,no
+schneiderkamplab/dfm13-wave4-wikipedia-sl-paragraph-reordering,,sl,audit_status,no,metadata name,yes
+schneiderkamplab/dfm13-wave4-wikipedia-sl-paragraph-reordering,,sl,component,no,not sentences,yes
+schneiderkamplab/dfm13-wave4-wikipedia-sl-paragraph-reordering,,sl,quality_status,no,not sentences,yes
+schneiderkamplab/dfm13-wave4-wikipedia-sl-paragraph-reordering,,sl,audit.reason,no,metadata name,yes
+Nicolas-BZRD/English_French_Songs_Lyrics_Translation_Original,,sl,artist_name,no,not sentences,yes
+Nicolas-BZRD/English_French_Songs_Lyrics_Translation_Original,,sl,album_name,no,not sentences,yes
+Nicolas-BZRD/English_French_Songs_Lyrics_Translation_Original,,sl,title,no,not sentences,yes
+Nicolas-BZRD/English_French_Songs_Lyrics_Translation_Original,,sl,french_version,no,other language in the name,yes
+Nicolas-BZRD/English_French_Songs_Lyrics_Translation_Original,,sl,original_version,no,marked as another language,yes
+Nicolas-BZRD/English_French_Songs_Lyrics_Translation_Original,,sl,language,no,marked as another language,yes
+maximoss/lingnli-multi,,bg,language,no,marked as another language,yes
+maximoss/lingnli-multi,,bg,premise,no,marked as another language,yes
+maximoss/lingnli-multi,,bg,hypothesis,no,marked as another language,yes
+maximoss/lingnli-multi,,bg,label,no,metadata name,yes
+maximoss/lingnli-multi,,bg,label_text,no,metadata name,yes
+maximoss/lingnli-multi,,bg,premise_original,no,marked as another language,yes
+maximoss/lingnli-multi,,bg,hypothesis_original,no,marked as another language,yes
+administraktor/hrvatski-dataset,cpt-small,hr,text,yes,,yes
+mteb/WikipediaRetrievalMultilingual,sr-qrels,sr,query-id,no,metadata name,yes
+mteb/WikipediaRetrievalMultilingual,sr-qrels,sr,corpus-id,no,metadata name,yes
+permitt/superglue-hr,rte,hr,premise,yes,,yes
+permitt/superglue-hr,rte,hr,hypothesis,yes,,yes

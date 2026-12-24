@@ -1,0 +1,36 @@
+repo_id,revision,subset,language,rows,cause
+petkopetkov/gsm8k-bg,49864a70a1641601a3269dc07db62ab08a32c430,,bg,20,
+FrancophonIA/ParlaMint_4.1,2c29f8bea6781af8a5757caf2355725e6c75e602,,sl,0,"ValueError: no readable files: {'no extension': 1, '.md': 1, '.zip': 1}"
+joelniklaus/EU_Wikipedias,d6115c5b9a52a758d6f0d08f0bd9b19df294edf9,,hr,20,
+Twitter/HashtagPrediction,ed7cc1bbeea46791a75ece509a414c12fd264167,,sl,0,"ValueError: no readable files: {'no extension': 1, '.md': 1, '.zip': 1}"
+openeurollm/propella-annotations,30cccc452be1baa2f4273460594bf6a162f5f841,nemotron-post-training-v2,sr,20,
+UE-CESE/evolutions-recentes-de-leconomie-sociale-dans-lunion-europeenne-synthese,14df5af69064b24dfd4bec61ecad3ab0fd92668e,,sl,0,"ValueError: no readable files: {'.pdf': 23, 'no extension': 1, '.md': 1}"
+mteb/FloresBitextMining,863ac039b06990daec7190e6af00ea12ec854cfa,,mk,20,
+LumiOpen/opengpt-x_mmlux,d4a99431a363e01cf9cba368b6ed0217cde7425e,high_school_biology_SL,sl,20,
+dglover1/mapa-eur-lex,4efbe6b90a17d1e5be5f6608a2c21aaf2c8315e8,,bg,20,
+dinhanhx/crossmodal-3600,626edd362212f58b84ef7dc94f0a9d3557cd8889,,hr,20,
+huawei-noah/entity_cs,32c89f7c52f16e46115d9c31e6000ddb081b3de3,,mk,20,
+cyanic-selkie/wikianc,afb42306115c36afbaab9b13fc4545b724ae66c4,sr,sr,20,
+maknee/minigpt4-7b-ggml,79340163b5a9a37908610cc71a7e1dd3c7f77889,,sl,0,datasets.exceptions.DataFilesNotFoundError: No (supported) data files found in maknee/minigpt4-7b-ggml
+croguana/hr-curated-text,7038033aa9d8132cfd1bef74e3db19a7e96ca918,finepdfs,hr,20,
+schneiderkamplab/dfm13-wave4-opus-da-sr,888aab2f51edfd6660fa0ad3f976b6e600a0a93c,,sr,20,
+schneiderkamplab/dfm13-wave4-opus-bs-nl,6d09c872134d6ccc40167b18c7ec2fa1487c77e5,,bs,20,
+Books-of-Jeremiah/raw-OCR-serbian-cyrillic,cd14122c6e17c7224efe018a3184041bd9f9cd46,,sr,20,
+Youseff1987/multilingual_translation_gen_binarized,3b96e03da85441248c478245caf24139a08af9ef,,hr,20,
+BH-Language-AI/bs-decision-bh2-mixv3-v01,2733b15572f087ccd369059f2f2d5a940ff9a5ec,,bs,20,
+mteb/eurlex-multilingual,dc4c0fe5ac8d9a6025f1cc575c42a487dbfbd0d1,sl,sl,20,
+ppground/SN-echoes,4bdaf16ec721e7537654cce39c765e444f0ef421,whisper_v2,bs,20,
+legesher/language-corpus,7354f75a159d314a815ddc2ca47d01d5dc867221,endorsements,sr,20,
+rasgaard/fleurs_test,34796466bf999eeb4658c895dba00069dc9e810c,bg_bg,bg,20,
+pauhu/acquis-cultural-heritage,f74759fc485803b81bd2eb7840c4f3c919c849d2,,sl,20,
+FrancophonIA/Deltacorpus_1.1,72fa8f2099e8cba903037533cba6c01e7e0ebceb,mkd,mk,20,
+jerteh/SrpKor4Tagging,4f853353dd34825e52c08114ed8d30d6ffbb1a9b,,sr,20,
+knightcy/wikipedia,aa00100b1c3a8f8c9485974dbb656fcd23c312d9,20231101.sr,sr,20,
+schneiderkamplab/dfm13-wave4-opus-hr-nn,a46eae43acd49583424374aa102919c96a7ca552,,hr,20,
+NeuML/wikipedia,fb1c38193b9817b67ce4cf1f34e71848e2c9f220,,sr,0,"ValueError: no readable files: {'no extension': 1, '.md': 1, '.py': 1}"
+schneiderkamplab/dfm13-wave4-wikipedia-sl-paragraph-reordering,e8e48430ab8eadd7e3141fad477a4b06f2844690,,sl,20,
+Nicolas-BZRD/English_French_Songs_Lyrics_Translation_Original,f2b64a358132305095e602ce11819d834344d90f,,sl,20,
+maximoss/lingnli-multi,cf78d295ef80e34d88d7a28ab2f426cbef4de3af,,bg,20,
+administraktor/hrvatski-dataset,b85b0a7e609b2d3ccb1f722ba663d179e9da565a,cpt-small,hr,20,
+mteb/WikipediaRetrievalMultilingual,757426bd952ed691a381c46719bf78cd149041e7,sr-qrels,sr,20,
+permitt/superglue-hr,2001a05f317debc6b5e3061b16d01d8423c0925d,rte,hr,20,
