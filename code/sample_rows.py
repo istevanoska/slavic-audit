@@ -13,17 +13,20 @@ from datasets import load_dataset_builder
 
 SEED = 20261224
 DRAWS = 5                 # files per dataset, and row groups per parquet file
-START = 20_000_000        # bytes read from a small or compressed file
+START = 20_000_000        # bytes read from a small, compressed or Arrow file
 TEXT = (".jsonl", ".ndjson", ".json", ".csv", ".tsv", ".txt")
 PACKED = (".gz", ".zst", ".xz", ".bz2")
+NOT_DATA = {"dataset_infos.json", "dataset_info.json", "dataset_dict.json", "state.json"}
 csv.field_size_limit(START)
 
 
 def kind(path):
-    name = path.lower()
+    name = os.path.basename(path).lower()
+    if name in NOT_DATA:
+        return None
     for ending in PACKED:
         name = name.removesuffix(ending)
-    return next((e for e in (".parquet",) + TEXT if name.endswith(e)), None)
+    return next((e for e in (".parquet", ".arrow") + TEXT if name.endswith(e)), None)
 
 
 def list_files(repo, subset, revision):
@@ -36,7 +39,6 @@ def list_files(repo, subset, revision):
     if not any(kind(f) for f in files):
         fs, path = fsspec.core.url_to_fs(root)
         files = [fs.unstrip_protocol(f) for f in fs.find(path)]
-        files = [f for f in files if os.path.basename(f) != "dataset_infos.json"]
         if subset and any(kind(f) for f in files):
             files = [f for f in files if subset in f]
             if not files:
@@ -78,6 +80,23 @@ def from_parquet(path, n, rng):
         return rows
 
 
+def from_arrow(path, n, rng):
+    """n rows of the first START bytes; an Arrow stream can only be read from the beginning."""
+    with fsspec.open(path, "rb") as f:
+        is_file = f.read(6) == b"ARROW1"
+        f.seek(0)
+        reader = pa.ipc.open_file(f) if is_file else pa.ipc.open_stream(f)
+        batches, size = [], 0
+        for batch in (map(reader.get_batch, range(reader.num_record_batches)) if is_file else reader):
+            batches.append(batch)
+            size += batch.nbytes
+            if size > START:
+                break
+        table = pa.Table.from_batches(batches, reader.schema)
+    table = table.select([c.name for c in table.schema if not is_binary(c.type)])
+    return [(i, table.slice(i, 1).to_pylist()[0]) for i in sorted(rng.sample(range(len(table)), min(n, len(table))))]
+
+
 def parse(text, ending):
     if ending in (".csv", ".tsv"):
         return list(csv.DictReader(io.StringIO(text), delimiter="\t" if ending == ".tsv" else ","))
@@ -98,7 +117,9 @@ def parse(text, ending):
 
 def from_start(path, n, rng):
     """n rows of the first START bytes: all of a small file, the beginning of a compressed one."""
-    with fsspec.open(path, "rb", compression="infer") as f:
+    zst = path.lower().endswith(".zst")        # fsspec would need one more package for it
+    with fsspec.open(path, "rb", compression=None if zst else "infer") as f:
+        f = pa.CompressedInputStream(f, "zstd") if zst else f
         data = f.read(START)
         if f.read(1):
             data = data[:data.rfind(b"\n") + 1]
@@ -145,6 +166,8 @@ def sample_rows(repo, subset=None, revision=None, n=20, seed=SEED):
             break
         if kind(f) == ".parquet":
             rows = from_parquet(f, want, rng)
+        elif kind(f) == ".arrow":
+            rows = from_arrow(f, want, rng)
         elif f.lower().endswith(PACKED) or sizes[f] <= START:
             rows = from_start(f, want, rng)
         else:

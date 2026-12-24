@@ -1,0 +1,11 @@
+repo_id,revision,subset,language,format,size,rows,rows_with_text,columns,seconds,cause
+Serbian-AI-Society/NanoDBPedia-bm25,c7d67bd12bd2dcf44420dc86c4dca72e372b68d2,queries,sr,parquet,1K<n<10K,20,20,_id;text,4,
+xacer/librivox-tracks,601c732bfa8c47387ec8e6e4b99024dfbcbec0e9,,sr,parquet,100K<n<1M,20,20,language;text;url;duration;book_id;section_id;reader_id;book_title;section_title;section_num;reader_name;url_64kb,5,
+VedaLabs/wit_base,9c7859ee9593e150f5895718a701b59d7175a8a8,,bg,parquet,1M<n<10M,20,20,image_url;embedding;metadata_url;original_height;original_width;mime_type;caption_attribution_description;wit_features,37,
+schneiderkamplab/dfm13-wave4-opus-bs-ca,3eaab7f3e373dcd05665cf7f3e33aa8df216444f,,bs,json,n<1K,20,20,id;language;task;pair;messages;target_message_index;rendered_tokens;provenance;audit;quality_status;admission_authorized;source_pair_id,3,
+40u1d10t/to-train-my-model,6b6d6e746202488efa76662d56b1484d4c31639c,bg,bg,json,1B<n<10B,20,20,id;document_lang;scores;langs;text;url;collection,6,
+DosimeterAudit/ai-disinformation-benchmark,b65ed0b3c357c674c14c21167c236fc5a84040e5,datasets,sl,csv,1K<n<10K,8,8,number;dataset;questions;responses;counted;first_day;last_day;assistants;folder,4,
+catherinearnett/morphscore,bd39be59e4d17f3d324c405aeb9adc51216a52e3,,sr,csv,1M<n<10M,20,20,;language;dataset_source;data_split;wordform;unique;lemma;stem;preceding_part;following_part;pos;morph_comp;sentence;sentence_id;word_freq;word_freq_norm,10,
+goldfish-models/fish-food,78ebeecb8a650267094071d87fbc8241c36ec96f,srp_cyrl,sr,text,1B<n<10B,20,20,text,10,
+SoccerNet/SN-echoes,cd31d695bd70ec09b5fc5e3da11f31452de7efe6,whisper_v2,bs,arrow,1M<n<10M,20,20,segment_index;start_time;end_time;text;game,7,
+Helsinki-NLP/qed_amara,a5c74deca15a93dd2ebc34d5f1b75601a700ca2e,de-fr,sl,no tag,100K<n<1M,0,0,,1,"ValueError: no readable files: {'no extension': 1, '.md': 1, '.py': 1}"
