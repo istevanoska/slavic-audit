@@ -1,0 +1,61 @@
+test_set,language,script,tool,n,exact,group
+SIB-200,bg,Cyrl,OpenLID-v3,1004,1.0,1.0
+SIB-200,mk,Cyrl,OpenLID-v3,1004,0.998,0.998
+SIB-200,sl,Latn,OpenLID-v3,1004,0.999,0.999
+SIB-200,hr,Latn,OpenLID-v3,1004,0.8317,0.999
+SIB-200,bs,Latn,OpenLID-v3,1004,0.5867,1.0
+SIB-200,sr,Cyrl,OpenLID-v3,1004,1.0,1.0
+SIB-200,sr,Latn,OpenLID-v3,1004,0.5139,0.998
+UDHR,sr,Cyrl,OpenLID-v3,59,1.0,1.0
+UDHR,mk,Cyrl,OpenLID-v3,58,1.0,1.0
+UDHR,hr,Latn,OpenLID-v3,58,0.9655,1.0
+UDHR,bg,Cyrl,OpenLID-v3,58,1.0,1.0
+UDHR,bs,Cyrl,OpenLID-v3,59,0.0,1.0
+UDHR,sr,Latn,OpenLID-v3,59,0.4746,1.0
+UDHR,sl,Latn,OpenLID-v3,59,1.0,1.0
+UDHR,cnr,Latn,OpenLID-v3,59,0.0,1.0
+UDHR,bs,Latn,OpenLID-v3,59,0.3898,1.0
+Twitter,bs,Latn,OpenLID-v3,75,0.68,0.9733
+Twitter,cnr,Latn,OpenLID-v3,56,0.0,0.9821
+Twitter,sr,Latn,OpenLID-v3,394,0.5635,0.967
+Twitter,hr,Latn,OpenLID-v3,89,0.7528,0.9213
+SIB-200,bg,Cyrl,GlotLID v3,1004,1.0,1.0
+SIB-200,mk,Cyrl,GlotLID v3,1004,0.999,0.999
+SIB-200,sl,Latn,GlotLID v3,1004,1.0,1.0
+SIB-200,hr,Latn,GlotLID v3,1004,0.9512,0.999
+SIB-200,bs,Latn,GlotLID v3,1004,0.4582,1.0
+SIB-200,sr,Cyrl,GlotLID v3,1004,1.0,1.0
+SIB-200,sr,Latn,GlotLID v3,1004,0.2012,0.999
+UDHR,sr,Cyrl,GlotLID v3,59,0.9831,0.9831
+UDHR,mk,Cyrl,GlotLID v3,58,1.0,1.0
+UDHR,hr,Latn,GlotLID v3,58,1.0,1.0
+UDHR,bg,Cyrl,GlotLID v3,58,1.0,1.0
+UDHR,bs,Cyrl,GlotLID v3,59,0.0,0.9831
+UDHR,sr,Latn,GlotLID v3,59,0.2712,0.9831
+UDHR,sl,Latn,GlotLID v3,59,1.0,1.0
+UDHR,cnr,Latn,GlotLID v3,59,0.0,1.0
+UDHR,bs,Latn,GlotLID v3,59,0.3051,0.9831
+Twitter,bs,Latn,GlotLID v3,75,0.4933,0.8533
+Twitter,cnr,Latn,GlotLID v3,56,0.1964,0.9286
+Twitter,sr,Latn,GlotLID v3,394,0.1701,0.868
+Twitter,hr,Latn,GlotLID v3,89,0.7191,0.8876
+SIB-200,bg,Cyrl,GlotLID v4,1004,1.0,1.0
+SIB-200,mk,Cyrl,GlotLID v4,1004,1.0,1.0
+SIB-200,sl,Latn,GlotLID v4,1004,1.0,1.0
+SIB-200,hr,Latn,GlotLID v4,1004,0.8516,0.999
+SIB-200,bs,Latn,GlotLID v4,1004,0.5817,0.997
+SIB-200,sr,Cyrl,GlotLID v4,1004,1.0,1.0
+SIB-200,sr,Latn,GlotLID v4,1004,0.4233,0.999
+UDHR,sr,Cyrl,GlotLID v4,59,0.9831,0.9831
+UDHR,mk,Cyrl,GlotLID v4,58,1.0,1.0
+UDHR,hr,Latn,GlotLID v4,58,1.0,1.0
+UDHR,bg,Cyrl,GlotLID v4,58,1.0,1.0
+UDHR,bs,Cyrl,GlotLID v4,59,0.0,0.9831
+UDHR,sr,Latn,GlotLID v4,59,0.4576,1.0
+UDHR,sl,Latn,GlotLID v4,59,1.0,1.0
+UDHR,cnr,Latn,GlotLID v4,59,0.0,1.0
+UDHR,bs,Latn,GlotLID v4,59,0.4915,0.9831
+Twitter,bs,Latn,GlotLID v4,75,0.7867,0.9733
+Twitter,cnr,Latn,GlotLID v4,56,0.0,1.0
+Twitter,sr,Latn,GlotLID v4,394,0.7665,0.9721
+Twitter,hr,Latn,GlotLID v4,89,0.6404,0.9213

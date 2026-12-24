@@ -1,0 +1,113 @@
+test_set,true,tool,predicted,n
+SIB-200,mkd_Cyrl,OpenLID-v3,srp_Cyrl,1
+SIB-200,mkd_Cyrl,OpenLID-v3,bul_Cyrl,1
+SIB-200,slv_Latn,OpenLID-v3,hrv_Latn,1
+SIB-200,hrv_Latn,OpenLID-v3,bos_Latn,163
+SIB-200,hrv_Latn,OpenLID-v3,srp_Latn,5
+SIB-200,hrv_Latn,OpenLID-v3,slv_Latn,1
+SIB-200,bos_Latn,OpenLID-v3,hrv_Latn,395
+SIB-200,bos_Latn,OpenLID-v3,srp_Latn,20
+SIB-200,srp_Latn,OpenLID-v3,bos_Latn,344
+SIB-200,srp_Latn,OpenLID-v3,hrv_Latn,142
+SIB-200,srp_Latn,OpenLID-v3,slv_Latn,2
+UDHR,hrv_Latn,OpenLID-v3,bos_Latn,1
+UDHR,hrv_Latn,OpenLID-v3,srp_Latn,1
+UDHR,bos_Cyrl,OpenLID-v3,srp_Cyrl,59
+UDHR,srp_Latn,OpenLID-v3,bos_Latn,23
+UDHR,srp_Latn,OpenLID-v3,hrv_Latn,8
+UDHR,cnr_Latn,OpenLID-v3,bos_Latn,45
+UDHR,cnr_Latn,OpenLID-v3,hrv_Latn,12
+UDHR,cnr_Latn,OpenLID-v3,srp_Latn,2
+UDHR,bos_Latn,OpenLID-v3,hrv_Latn,33
+UDHR,bos_Latn,OpenLID-v3,srp_Latn,3
+Twitter,bos_Latn,OpenLID-v3,hrv_Latn,17
+Twitter,bos_Latn,OpenLID-v3,srp_Latn,5
+Twitter,bos_Latn,OpenLID-v3,eng_Latn,1
+Twitter,bos_Latn,OpenLID-v3,kas_Arab,1
+Twitter,cnr_Latn,OpenLID-v3,bos_Latn,36
+Twitter,cnr_Latn,OpenLID-v3,hrv_Latn,10
+Twitter,cnr_Latn,OpenLID-v3,srp_Latn,9
+Twitter,cnr_Latn,OpenLID-v3,eng_Latn,1
+Twitter,srp_Latn,OpenLID-v3,bos_Latn,113
+Twitter,srp_Latn,OpenLID-v3,hrv_Latn,46
+Twitter,srp_Latn,OpenLID-v3,eng_Latn,10
+Twitter,srp_Latn,OpenLID-v3,ita_Latn,1
+Twitter,srp_Latn,OpenLID-v3,ron_Latn,1
+Twitter,srp_Latn,OpenLID-v3,slv_Latn,1
+Twitter,hrv_Latn,OpenLID-v3,bos_Latn,15
+Twitter,hrv_Latn,OpenLID-v3,eng_Latn,6
+Twitter,hrv_Latn,OpenLID-v3,slv_Latn,1
+SIB-200,mkd_Cyrl,GlotLID v3,srp_Cyrl,1
+SIB-200,hrv_Latn,GlotLID v3,bos_Latn,47
+SIB-200,hrv_Latn,GlotLID v3,srp_Latn,1
+SIB-200,hrv_Latn,GlotLID v3,slv_Latn,1
+SIB-200,bos_Latn,GlotLID v3,hrv_Latn,538
+SIB-200,bos_Latn,GlotLID v3,srp_Latn,6
+SIB-200,srp_Latn,GlotLID v3,bos_Latn,550
+SIB-200,srp_Latn,GlotLID v3,hrv_Latn,251
+SIB-200,srp_Latn,GlotLID v3,slv_Latn,1
+UDHR,srp_Cyrl,GlotLID v3,bul_Cyrl,1
+UDHR,bos_Cyrl,GlotLID v3,srp_Cyrl,58
+UDHR,bos_Cyrl,GlotLID v3,bul_Cyrl,1
+UDHR,srp_Latn,GlotLID v3,bos_Latn,30
+UDHR,srp_Latn,GlotLID v3,hrv_Latn,12
+UDHR,srp_Latn,GlotLID v3,slv_Latn,1
+UDHR,cnr_Latn,GlotLID v3,bos_Latn,38
+UDHR,cnr_Latn,GlotLID v3,hrv_Latn,20
+UDHR,cnr_Latn,GlotLID v3,srp_Latn,1
+UDHR,bos_Latn,GlotLID v3,hrv_Latn,39
+UDHR,bos_Latn,GlotLID v3,srp_Latn,1
+UDHR,bos_Latn,GlotLID v3,slv_Latn,1
+Twitter,bos_Latn,GlotLID v3,hrv_Latn,21
+Twitter,bos_Latn,GlotLID v3,ckm_Latn,8
+Twitter,bos_Latn,GlotLID v3,cnr_Latn,6
+Twitter,bos_Latn,GlotLID v3,pcm_Latn,1
+Twitter,bos_Latn,GlotLID v3,eng_Latn,1
+Twitter,bos_Latn,GlotLID v3,dag_Latn,1
+Twitter,cnr_Latn,GlotLID v3,bos_Latn,21
+Twitter,cnr_Latn,GlotLID v3,hrv_Latn,20
+Twitter,cnr_Latn,GlotLID v3,ckm_Latn,3
+Twitter,cnr_Latn,GlotLID v3,pcm_Latn,1
+Twitter,srp_Latn,GlotLID v3,bos_Latn,113
+Twitter,srp_Latn,GlotLID v3,cnr_Latn,90
+Twitter,srp_Latn,GlotLID v3,hrv_Latn,72
+Twitter,srp_Latn,GlotLID v3,ckm_Latn,42
+Twitter,srp_Latn,GlotLID v3,eng_Latn,7
+Twitter,srp_Latn,GlotLID v3,ita_Latn,1
+Twitter,srp_Latn,GlotLID v3,jam_Latn,1
+Twitter,srp_Latn,GlotLID v3,pcm_Latn,1
+Twitter,hrv_Latn,GlotLID v3,bos_Latn,12
+Twitter,hrv_Latn,GlotLID v3,eng_Latn,6
+Twitter,hrv_Latn,GlotLID v3,ckm_Latn,3
+Twitter,hrv_Latn,GlotLID v3,cnr_Latn,3
+Twitter,hrv_Latn,GlotLID v3,slv_Latn,1
+SIB-200,hrv_Latn,GlotLID v4,bos_Latn,148
+SIB-200,hrv_Latn,GlotLID v4,slv_Latn,1
+SIB-200,bos_Latn,GlotLID v4,hrv_Latn,402
+SIB-200,bos_Latn,GlotLID v4,srp_Latn,15
+SIB-200,bos_Latn,GlotLID v4,slv_Latn,3
+SIB-200,srp_Latn,GlotLID v4,bos_Latn,448
+SIB-200,srp_Latn,GlotLID v4,hrv_Latn,130
+SIB-200,srp_Latn,GlotLID v4,slv_Latn,1
+UDHR,srp_Cyrl,GlotLID v4,rus_Cyrl,1
+UDHR,bos_Cyrl,GlotLID v4,srp_Cyrl,58
+UDHR,bos_Cyrl,GlotLID v4,rus_Cyrl,1
+UDHR,srp_Latn,GlotLID v4,bos_Latn,25
+UDHR,srp_Latn,GlotLID v4,hrv_Latn,7
+UDHR,cnr_Latn,GlotLID v4,bos_Latn,46
+UDHR,cnr_Latn,GlotLID v4,hrv_Latn,13
+UDHR,bos_Latn,GlotLID v4,hrv_Latn,29
+UDHR,bos_Latn,GlotLID v4,slv_Latn,1
+Twitter,bos_Latn,GlotLID v4,srp_Latn,11
+Twitter,bos_Latn,GlotLID v4,hrv_Latn,3
+Twitter,bos_Latn,GlotLID v4,eng_Latn,2
+Twitter,cnr_Latn,GlotLID v4,bos_Latn,44
+Twitter,cnr_Latn,GlotLID v4,srp_Latn,8
+Twitter,cnr_Latn,GlotLID v4,hrv_Latn,4
+Twitter,srp_Latn,GlotLID v4,bos_Latn,77
+Twitter,srp_Latn,GlotLID v4,eng_Latn,10
+Twitter,srp_Latn,GlotLID v4,hrv_Latn,4
+Twitter,srp_Latn,GlotLID v4,ita_Latn,1
+Twitter,hrv_Latn,GlotLID v4,bos_Latn,23
+Twitter,hrv_Latn,GlotLID v4,eng_Latn,7
+Twitter,hrv_Latn,GlotLID v4,srp_Latn,2
