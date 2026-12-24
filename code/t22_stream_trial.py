@@ -31,7 +31,6 @@ CAUSES = [         # the first match wins
 
 
 def explain(e):
-    """(cause, message) from an error and the errors behind it."""
     parts = []
     while e is not None:
         parts.append(f"{type(e).__name__}: {e}")
@@ -139,7 +138,7 @@ def main():
 
 
 if __name__ == "__main__":
-    if len(sys.argv) == 3:                 # started by run_item
+    if len(sys.argv) == 3:
         result = read_item(json.loads(sys.argv[1]))
         with open(sys.argv[2], "w", encoding="utf-8") as f:
             json.dump(result, f, ensure_ascii=False)
